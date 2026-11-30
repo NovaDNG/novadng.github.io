@@ -274,77 +274,6 @@
       </tags>
   </entry>
   <entry>
-    <title>一些CeVIO AI入門小技巧 (以星界為例)</title>
-    <url>/2022-12/CeVIOAItipsandtricks/</url>
-    <content><![CDATA[<blockquote>
-<p>本文成文於2022年末, 其中很多資訊已經過時, CeVIO AI 也經歷過多次大版本更新, 請斟酌參考. </p>
-</blockquote>
-<p>這篇文章主要是給想要購買可不&#x2F;星界&#x2F;裏命&#x2F;狐子&#x2F;羽累的觀測者同好作為一個入門的補充讀物. 這篇文章面向的是和一年前的我一樣在此前沒有任何Vocaloid相關經驗的使用者, 如果你覺得自己對調教毫無經驗而感到畏懼的話, 大可不必, 入門CeVIO AI比你想象的要容易得多. </p>
-<iframe loading="lazy" height="480" style="width:100%;max-width:720px;background:transparent;" src="https://www.youtube.com/embed/P4u_COefgGY" title="Daily Note/酔シグレ (covered by星界)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-<p><em>我做的Daily Note星界翻唱</em></p>
-<p>那麼在正式開始前, 你應該要對CeVIO AI有一些基本的瞭解. 夜輪老師有翻譯了<a href="https://cevio-user-guide-unofficial.github.io/CeVIO-AI/">官方使用者指南</a>, 天雨大佬也寫了一系列<a href="https://www.bilibili.com/read/readlist/rl508759">基礎入門指南</a>, 這篇文章預設你已經看過這兩份指南了. 就算你自認為是軟體使用的天才我也強烈推薦好好看看這系列文章, 免得像去年的我一樣因為盲目自信而浪費大量寶貴的時間精力. </p>
-<h3 id="1-CeVIO-AI之外"><a href="#1-CeVIO-AI之外" class="headerlink" title="1. CeVIO AI之外"></a>1. CeVIO AI之外</h3><p>CeVIO AI本身畢竟不是一款正經的DAW, 你難免會需要藉助其他DAW以及各種輔助工具的幫助 ⸺ 尤其是當你像我一樣, 想要給一首極其小眾的歌曲做翻唱的時候. 如果你有非常強的樂理基礎, 扒譜對你來說毫無難度的話可以直接跳過這一步; 但如果你和我一樣是一個音感普通, 樂理基本忘光光的人, 那我強烈推薦一款輔助工具: <a href="https://supermegaultragroovy.com/products/capo/">capo</a>. 很可惜的是, 這款應用目前只支援macOS和iOS. 或者你用來搭配CeVIO AI的正經DAW有提供恰當的頻譜分析功能, 那麼請善加利用. 這些頻譜分析工具可以讓你更好地確定歌詞的音高. </p>
-<img src="SCR-20221209-e4n.avif" class="noshadow">
-<center>capo的介面</center><br/>
-
-<p>除了音準, 另外一個重要的參數是拍子. 儘管很多DAW都提供了用滑鼠&#x2F;鍵盤打拍來確定拍子的功能, 但是對於稍長一點的歌曲而言1~2bpm的區別就可以造成在歌曲中後段的嚴重節拍失調, 所以使用capo或DAW自帶的精確節拍分析工具儘可能地在開頭就找準節拍就非常重要. 如果你在做到中後期的時候突然意識到了節拍設定錯誤造成了失調, 除了推倒重來之外還有一個辦法: 使用標尺上的tempo標尺, 從曲子中間開始插入正確的節拍. 雖然是dirty hack但好歹可以亡羊補牢, 省去一些推倒重來的時間. </p>
-<h3 id="2-情感"><a href="#2-情感" class="headerlink" title="2. 情感"></a>2. 情感</h3><p>對於星界和之後的音樂同位體來說, 情感參數是唯一一個需要儘早決定的可調整參數, 因為只有它是一個全域性, 無法針對某一個特定區域調整的參數. 情感會大幅影響預設音符的音高, 顫音振幅和頻率, 儘早決定合適的數值可以省去很多後期調整的麻煩. 但是注意了, 儘管調高情感值會讓一些預設音符發音聽起來十分自然, 但也會造成很多預設音符的音高變得非常奇怪, 所以我強烈不建議把情感拉滿. </p>
-<img src="SCR-20221209-ejw.avif" class="noshadow">
-<center>情感拉高之後預設曲線就會出現一些迷之情況</center><br/>
-
-
-<h3 id="3-呼吸音"><a href="#3-呼吸音" class="headerlink" title="3. 呼吸音"></a>3. 呼吸音</h3><p>CeVIO AI對於什麼時候加呼吸音⋯⋯ 嗯, 有一套自己的想法. 如果你發現在自己不想聽到呼吸音&#x2F;邏輯上說不通的地方出現了換氣聲, 那最簡單粗暴的方法就是開啟音量面板把換氣聲處的音量砍掉. 我試過用連音標記消除換氣, 但這方法時靈時不靈, 感覺需要碰運氣. </p>
-<img src="SCR-20221209-fe2.avif" class="noshadow">
-
-<center>圖上已經在樂句頭尾加入了連唱標記, 然而CeVIO AI依然在中間插入了換氣, 我才用壓音量方式砍平換氣</center><br/>
-
-<p>至於加入換氣聲, 如果是在語句中的話可以給換氣聲前一個音符加入換氣標記 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(右鍵 - プロパティ&#x2F;property - ブレス&#x2F;breath)</span>. 但如果是在語句開頭, 可以在第一個音符前空1&#x2F;4拍 ~ 半拍 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(取決於你想要多長的吸氣聲)</span> 的位置加入隨便什麼音符, 然後在那個音符上設定換氣標記, 再開啟音量面板將額外加入的那個音的音量降到最低, 就相當於在語句前加入了呼吸聲. </p>
-<img src="SCR-20221209-edf.avif" class="noshadow">
-
-<center>注意最開頭那個額外的 ｢は｣</center><br/>
-
-
-<h3 id="4-填詞"><a href="#4-填詞" class="headerlink" title="4. 填詞"></a>4. 填詞</h3><p>很多時候你需要根據自己的判斷來拆音. 雖然相同的效果也可以透過手動劃線, 調整音量和修改音素時長來達成, 但直接在畫音符的時候拆音往往能給你更多的操作空間. 當然, 在開頭兩個指南里也提到了很多填詞相關的注意事項, 我的建議是可以把原曲的人聲音軌提取出來作為reference. 如果你的DAW沒有這樣的功能, 那<a href="https://vocalremover.org/">vocalremover</a>能提供一個效果堪用的工具. </p>
-<img src="SCR-20221209-fo9.avif" class="noshadow">
-
-<center>｢たまま｣ 被我拆成了 ｢たあままあ｣</center><br/>
-
-
-<h3 id="5-音準"><a href="#5-音準" class="headerlink" title="5. 音準"></a>5. 音準</h3><p>如果你已經按照1. 裡的建議檢視過原曲的頻譜, 應該會注意到很多時候歌手的發音並不總是壓在相應音高的頻譜範圍內, 除卻顫音之外也經常會有一個長音首尾皆大幅偏離原本音高的現象, 但絕大多數情況下這依然聽起來十分悅耳. 實際上每位歌手的發聲方式各有不同, 但一般人類很難做到完美地完全踩在絕對正確的頻譜範圍內, 有各種滑音等等變化才符合普通人類的唱法. CeVIO AI自然也考慮到了這一點, 所以在輸入音高發生變化的音符時往往會生成一條較為自然的音高曲線. 但是 ⸺ CeVIO AI很多時候, 嗯, 有一套自己的想法, 經常發生矯枉過正的情況. 尤其是在星界, 情感值設定較高的時候, 預設的音高曲線會非常的放飛自我, 請務必多多試聽儘早發現這些問題. </p>
-<img src="SCR-20221209-ejm.avif" class="noshadow">
-
-<center>看似偏到九宵雲外的音高曲線, 但實際播放聽起來十分自然</center><br/>
-
-
-<h3 id="6-顫音"><a href="#6-顫音" class="headerlink" title="6. 顫音"></a>6. 顫音</h3><p>和音高相同, 每位歌手都有自己對顫音的理解和利用方式. CeVIO AI會預設給一些長音尾部加入顫音, 而且預設的振幅和週期與情感直接相關. 如果你想要模仿某位歌手的唱法, 仔細觀察歌手原曲的頻譜往往能大概瞭解他&#x2F;她的顫音特色, 然後再回到CeVIO AI裡調整振幅週期曲線. 如果你覺得調整曲線的方式太不直觀了, 也可以選擇刪掉預設曲線, 直接進入音高介面徒手繪製曲線, 也不失為一種辦法. </p>
-<img src="SCR-20221209-eul.avif" class="noshadow">
-
-<center>注意, 徒手畫的曲線依然會被顫音的兩個參數影響</center><br/>
-
-
-<h3 id="7-音色-Alpha"><a href="#7-音色-Alpha" class="headerlink" title="7. 音色 (Alpha)"></a>7. 音色 (Alpha)</h3><p>雖然和情感一樣也會持續顯示在畫面右側, 但實際上音色是可以單獨分區域調整的. 工具欄上的ALP項就是音色曲線調整介面, 可以根據曲子中的變化靈活進行調整. 總體來說, 音色值越高, 聲音聽起來就越開放, 成熟; 音色值越低, 聽起來就越尖細, 幼稚. </p>
-<img src="SCR-20221209-ehz.avif" class="noshadow">
-
-<center>這兩個嘆氣一般的 ｢啊啊｣ 我降低了音色值讓它聽起來語氣有所變化 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(雖然後來還是決定讓可不代勞了所以音量曲線直接拉到0)</span></center><br/>
-
-
-<h3 id="8-氣聲-Whisper-Voice"><a href="#8-氣聲-Whisper-Voice" class="headerlink" title="8. 氣聲 (Whisper Voice)"></a>8. 氣聲 (Whisper Voice)</h3><p>這個裏技是由<a href="https://twitter.com/NayutalieN/status/1429683978064207875">奶油糖星人</a>最早發現的, 感謝他! </p>
-<p>首先你需要確定發出氣聲的區域. 我自己的經驗是, 由於尚不明確氣聲產生的原理, 所以很難透過操作獲得介於氣聲和普通發聲之間的聲音, 導致在樂句中插入氣聲會顯得極其違和, 而且大多數時候在樂句頭尾使用氣聲也會很違和, 在極小部分情況下樂句頭尾使用氣聲能獲得奇效. </p>
-<p>確定適用範圍後, 你需要在強弱標尺 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(DYNAMICS)</span> 上在開始處雙擊, 將強弱記號改成pp或者ppp, 然後在結束處恢復為正常 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(預設為N)</span>. 之後將範圍內所有音符往下移動一個八度. 之後進入音高調整介面, 用範圍選擇工具 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(まとめ選択ツール &#x2F; Collectively Selection Tool)</span> 將區域內所有音高曲線選中, 之後用滑鼠將曲線拖回原本音高 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(往上移動一個八度)</span>. 進行這樣的操作之後, 這一段歌聲就會變成氣聲. 根據你的需要, 之後也可以進行音高修改, 顫音修改等操作, 氣聲效果依然會保留. </p>
-<img src="SCR-20221209-egj.avif" class="noshadow">
-
-<p>除此之外, 在除了あ行之外的發音裡, 進入音素時長調整介面將母音和字音的時間拉開, 會獲得更接近現實中氣聲的發音效果. </p>
-<img src="SCR-20221209-epz.avif" class="noshadow">
-
-
-<h3 id="9-其他小技巧"><a href="#9-其他小技巧" class="headerlink" title="9. 其他小技巧"></a>9. 其他小技巧</h3><p>在時間線&#x2F;標尺上滾動滾輪可以左右捲動畫面. 注意, 所有可調整的曲線裡只有音高曲線會隨著畫面上下移動, 其他曲線都是固定高度的, 所以調整時可以以音高介面為基準來確定顯示的畫面區域. </p>
-]]></content>
-      <tags>
-        <tag>music</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Photography is FUN ⸺ 轉接環, 毫釐間的文章</title>
     <url>/2025-12/Boryoza/</url>
     <content><![CDATA[<p class="exif-para"><img src="/2025-12/Boryoza/Fs.avif" alt="Dƒ &amp; Zƒ &amp; FM3ᴀ"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>200</sub>s<br>ISO 200<br>15 mm</small></p>
@@ -527,6 +456,77 @@
       <tags>
         <tag>gadget</tag>
         <tag>photography</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>一些CeVIO AI入門小技巧 (以星界為例)</title>
+    <url>/2022-12/CeVIOAItipsandtricks/</url>
+    <content><![CDATA[<blockquote>
+<p>本文成文於2022年末, 其中很多資訊已經過時, CeVIO AI 也經歷過多次大版本更新, 請斟酌參考. </p>
+</blockquote>
+<p>這篇文章主要是給想要購買可不&#x2F;星界&#x2F;裏命&#x2F;狐子&#x2F;羽累的觀測者同好作為一個入門的補充讀物. 這篇文章面向的是和一年前的我一樣在此前沒有任何Vocaloid相關經驗的使用者, 如果你覺得自己對調教毫無經驗而感到畏懼的話, 大可不必, 入門CeVIO AI比你想象的要容易得多. </p>
+<iframe loading="lazy" height="480" style="width:100%;max-width:720px;background:transparent;" src="https://www.youtube.com/embed/P4u_COefgGY" title="Daily Note/酔シグレ (covered by星界)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+<p><em>我做的Daily Note星界翻唱</em></p>
+<p>那麼在正式開始前, 你應該要對CeVIO AI有一些基本的瞭解. 夜輪老師有翻譯了<a href="https://cevio-user-guide-unofficial.github.io/CeVIO-AI/">官方使用者指南</a>, 天雨大佬也寫了一系列<a href="https://www.bilibili.com/read/readlist/rl508759">基礎入門指南</a>, 這篇文章預設你已經看過這兩份指南了. 就算你自認為是軟體使用的天才我也強烈推薦好好看看這系列文章, 免得像去年的我一樣因為盲目自信而浪費大量寶貴的時間精力. </p>
+<h3 id="1-CeVIO-AI之外"><a href="#1-CeVIO-AI之外" class="headerlink" title="1. CeVIO AI之外"></a>1. CeVIO AI之外</h3><p>CeVIO AI本身畢竟不是一款正經的DAW, 你難免會需要藉助其他DAW以及各種輔助工具的幫助 ⸺ 尤其是當你像我一樣, 想要給一首極其小眾的歌曲做翻唱的時候. 如果你有非常強的樂理基礎, 扒譜對你來說毫無難度的話可以直接跳過這一步; 但如果你和我一樣是一個音感普通, 樂理基本忘光光的人, 那我強烈推薦一款輔助工具: <a href="https://supermegaultragroovy.com/products/capo/">capo</a>. 很可惜的是, 這款應用目前只支援macOS和iOS. 或者你用來搭配CeVIO AI的正經DAW有提供恰當的頻譜分析功能, 那麼請善加利用. 這些頻譜分析工具可以讓你更好地確定歌詞的音高. </p>
+<img src="SCR-20221209-e4n.avif" class="noshadow">
+<center>capo的介面</center><br/>
+
+<p>除了音準, 另外一個重要的參數是拍子. 儘管很多DAW都提供了用滑鼠&#x2F;鍵盤打拍來確定拍子的功能, 但是對於稍長一點的歌曲而言1~2bpm的區別就可以造成在歌曲中後段的嚴重節拍失調, 所以使用capo或DAW自帶的精確節拍分析工具儘可能地在開頭就找準節拍就非常重要. 如果你在做到中後期的時候突然意識到了節拍設定錯誤造成了失調, 除了推倒重來之外還有一個辦法: 使用標尺上的tempo標尺, 從曲子中間開始插入正確的節拍. 雖然是dirty hack但好歹可以亡羊補牢, 省去一些推倒重來的時間. </p>
+<h3 id="2-情感"><a href="#2-情感" class="headerlink" title="2. 情感"></a>2. 情感</h3><p>對於星界和之後的音樂同位體來說, 情感參數是唯一一個需要儘早決定的可調整參數, 因為只有它是一個全域性, 無法針對某一個特定區域調整的參數. 情感會大幅影響預設音符的音高, 顫音振幅和頻率, 儘早決定合適的數值可以省去很多後期調整的麻煩. 但是注意了, 儘管調高情感值會讓一些預設音符發音聽起來十分自然, 但也會造成很多預設音符的音高變得非常奇怪, 所以我強烈不建議把情感拉滿. </p>
+<img src="SCR-20221209-ejw.avif" class="noshadow">
+<center>情感拉高之後預設曲線就會出現一些迷之情況</center><br/>
+
+
+<h3 id="3-呼吸音"><a href="#3-呼吸音" class="headerlink" title="3. 呼吸音"></a>3. 呼吸音</h3><p>CeVIO AI對於什麼時候加呼吸音⋯⋯ 嗯, 有一套自己的想法. 如果你發現在自己不想聽到呼吸音&#x2F;邏輯上說不通的地方出現了換氣聲, 那最簡單粗暴的方法就是開啟音量面板把換氣聲處的音量砍掉. 我試過用連音標記消除換氣, 但這方法時靈時不靈, 感覺需要碰運氣. </p>
+<img src="SCR-20221209-fe2.avif" class="noshadow">
+
+<center>圖上已經在樂句頭尾加入了連唱標記, 然而CeVIO AI依然在中間插入了換氣, 我才用壓音量方式砍平換氣</center><br/>
+
+<p>至於加入換氣聲, 如果是在語句中的話可以給換氣聲前一個音符加入換氣標記 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(右鍵 - プロパティ&#x2F;property - ブレス&#x2F;breath)</span>. 但如果是在語句開頭, 可以在第一個音符前空1&#x2F;4拍 ~ 半拍 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(取決於你想要多長的吸氣聲)</span> 的位置加入隨便什麼音符, 然後在那個音符上設定換氣標記, 再開啟音量面板將額外加入的那個音的音量降到最低, 就相當於在語句前加入了呼吸聲. </p>
+<img src="SCR-20221209-edf.avif" class="noshadow">
+
+<center>注意最開頭那個額外的 ｢は｣</center><br/>
+
+
+<h3 id="4-填詞"><a href="#4-填詞" class="headerlink" title="4. 填詞"></a>4. 填詞</h3><p>很多時候你需要根據自己的判斷來拆音. 雖然相同的效果也可以透過手動劃線, 調整音量和修改音素時長來達成, 但直接在畫音符的時候拆音往往能給你更多的操作空間. 當然, 在開頭兩個指南里也提到了很多填詞相關的注意事項, 我的建議是可以把原曲的人聲音軌提取出來作為reference. 如果你的DAW沒有這樣的功能, 那<a href="https://vocalremover.org/">vocalremover</a>能提供一個效果堪用的工具. </p>
+<img src="SCR-20221209-fo9.avif" class="noshadow">
+
+<center>｢たまま｣ 被我拆成了 ｢たあままあ｣</center><br/>
+
+
+<h3 id="5-音準"><a href="#5-音準" class="headerlink" title="5. 音準"></a>5. 音準</h3><p>如果你已經按照1. 裡的建議檢視過原曲的頻譜, 應該會注意到很多時候歌手的發音並不總是壓在相應音高的頻譜範圍內, 除卻顫音之外也經常會有一個長音首尾皆大幅偏離原本音高的現象, 但絕大多數情況下這依然聽起來十分悅耳. 實際上每位歌手的發聲方式各有不同, 但一般人類很難做到完美地完全踩在絕對正確的頻譜範圍內, 有各種滑音等等變化才符合普通人類的唱法. CeVIO AI自然也考慮到了這一點, 所以在輸入音高發生變化的音符時往往會生成一條較為自然的音高曲線. 但是 ⸺ CeVIO AI很多時候, 嗯, 有一套自己的想法, 經常發生矯枉過正的情況. 尤其是在星界, 情感值設定較高的時候, 預設的音高曲線會非常的放飛自我, 請務必多多試聽儘早發現這些問題. </p>
+<img src="SCR-20221209-ejm.avif" class="noshadow">
+
+<center>看似偏到九宵雲外的音高曲線, 但實際播放聽起來十分自然</center><br/>
+
+
+<h3 id="6-顫音"><a href="#6-顫音" class="headerlink" title="6. 顫音"></a>6. 顫音</h3><p>和音高相同, 每位歌手都有自己對顫音的理解和利用方式. CeVIO AI會預設給一些長音尾部加入顫音, 而且預設的振幅和週期與情感直接相關. 如果你想要模仿某位歌手的唱法, 仔細觀察歌手原曲的頻譜往往能大概瞭解他&#x2F;她的顫音特色, 然後再回到CeVIO AI裡調整振幅週期曲線. 如果你覺得調整曲線的方式太不直觀了, 也可以選擇刪掉預設曲線, 直接進入音高介面徒手繪製曲線, 也不失為一種辦法. </p>
+<img src="SCR-20221209-eul.avif" class="noshadow">
+
+<center>注意, 徒手畫的曲線依然會被顫音的兩個參數影響</center><br/>
+
+
+<h3 id="7-音色-Alpha"><a href="#7-音色-Alpha" class="headerlink" title="7. 音色 (Alpha)"></a>7. 音色 (Alpha)</h3><p>雖然和情感一樣也會持續顯示在畫面右側, 但實際上音色是可以單獨分區域調整的. 工具欄上的ALP項就是音色曲線調整介面, 可以根據曲子中的變化靈活進行調整. 總體來說, 音色值越高, 聲音聽起來就越開放, 成熟; 音色值越低, 聽起來就越尖細, 幼稚. </p>
+<img src="SCR-20221209-ehz.avif" class="noshadow">
+
+<center>這兩個嘆氣一般的 ｢啊啊｣ 我降低了音色值讓它聽起來語氣有所變化 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(雖然後來還是決定讓可不代勞了所以音量曲線直接拉到0)</span></center><br/>
+
+
+<h3 id="8-氣聲-Whisper-Voice"><a href="#8-氣聲-Whisper-Voice" class="headerlink" title="8. 氣聲 (Whisper Voice)"></a>8. 氣聲 (Whisper Voice)</h3><p>這個裏技是由<a href="https://twitter.com/NayutalieN/status/1429683978064207875">奶油糖星人</a>最早發現的, 感謝他! </p>
+<p>首先你需要確定發出氣聲的區域. 我自己的經驗是, 由於尚不明確氣聲產生的原理, 所以很難透過操作獲得介於氣聲和普通發聲之間的聲音, 導致在樂句中插入氣聲會顯得極其違和, 而且大多數時候在樂句頭尾使用氣聲也會很違和, 在極小部分情況下樂句頭尾使用氣聲能獲得奇效. </p>
+<p>確定適用範圍後, 你需要在強弱標尺 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(DYNAMICS)</span> 上在開始處雙擊, 將強弱記號改成pp或者ppp, 然後在結束處恢復為正常 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(預設為N)</span>. 之後將範圍內所有音符往下移動一個八度. 之後進入音高調整介面, 用範圍選擇工具 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(まとめ選択ツール &#x2F; Collectively Selection Tool)</span> 將區域內所有音高曲線選中, 之後用滑鼠將曲線拖回原本音高 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(往上移動一個八度)</span>. 進行這樣的操作之後, 這一段歌聲就會變成氣聲. 根據你的需要, 之後也可以進行音高修改, 顫音修改等操作, 氣聲效果依然會保留. </p>
+<img src="SCR-20221209-egj.avif" class="noshadow">
+
+<p>除此之外, 在除了あ行之外的發音裡, 進入音素時長調整介面將母音和字音的時間拉開, 會獲得更接近現實中氣聲的發音效果. </p>
+<img src="SCR-20221209-epz.avif" class="noshadow">
+
+
+<h3 id="9-其他小技巧"><a href="#9-其他小技巧" class="headerlink" title="9. 其他小技巧"></a>9. 其他小技巧</h3><p>在時間線&#x2F;標尺上滾動滾輪可以左右捲動畫面. 注意, 所有可調整的曲線裡只有音高曲線會隨著畫面上下移動, 其他曲線都是固定高度的, 所以調整時可以以音高介面為基準來確定顯示的畫面區域. </p>
+]]></content>
+      <tags>
+        <tag>music</tag>
       </tags>
   </entry>
   <entry>
@@ -809,39 +809,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Photography is FUN ⸺ 一些尼康老鏡頭</title>
-    <url>/2023-12/MoreNikkorVintageLens/</url>
-    <content><![CDATA[<p>這一年來我又陸續購入了一些老鏡頭, 其中比較值得一提的是Nikkor-P Auto 1:2.5 f&#x3D;105mm, Nikkor-S･C Auto 55mm ƒ&#x2F;1.2和AI Micro-Nikkor 55mm ƒ&#x2F;2.8 S. 從命名上也可以看出這幾枚鏡頭來自六､ 七十年代, 都是比父上大人還要年長的存在了. 它們都是那個年代裡極具特色的存在, 即使放在今天也絲毫不會過時的有趣鏡頭.</p>
-<h3 id="｢阿富汗少女｣-之前"><a href="#｢阿富汗少女｣-之前" class="headerlink" title="｢阿富汗少女｣ 之前"></a>｢阿富汗少女｣ 之前</h3><p>提到尼康的105mm鏡頭, 大概最為廣為人知的就是拍下了那張著名阿富汗少女肖像的<strong>AI Nikkor 105mm ƒ&#x2F;2.5</strong>. 網上關於她的介紹數不勝數, 它也的確是一枚配得上Steve McCurry的大師之器. 但我手頭的105&#x2F;2.5並不是這枚傳奇鏡頭, 而是在光學設計與外觀上都略有差異的Auto版. Auto版設計的年代更為久遠 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(1966)</span>, 雖然也是五枚鏡片構成, 但構造是三組五片 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(AI版則是四組五片)</span>.</p>
-<p>儘管是六十年代的設計, 但它依然是一枚以今天的目光來看也毫不遜色於真正阿富汗少女鏡的鏡頭. 除了全開光圈時畫面周邊銳度略微下降以及高光處容易產生較為明顯的紫邊之外, 它的各項表現都十分優秀. 不过它也有很符合六十年代老镜头的弱点: 全开光圈时距离越远分辨率下降得越快, 50米开外时主体会显得毛绒绒的, 这时候如果想获得锐利的画面还是收一点光圈才好.</p>
-<p><a data-flickr-embed="true" href="https://www.flickr.com/photos/geoffreyr/albums/72177720313371291" title="Nikkor 105/2.5"><img src="https://live.staticflickr.com/65535/53397363254_cf6ffe676a_h.jpg" alt="Nikkor 105/2.5"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script></p>
-<p>但是Auto鏡頭於我而言最大的優勢其實是外觀 ⸺ Auto版是經典的銀嘴設計, 對焦環也是全金屬齒輪狀凸起, 看起來非常優雅; 而AI版105&#x2F;2.5則改為了黑色鏡筒前端, 對焦環也變成了塑膠顆粒, 多了一些現代感而失去了Auto版的獨特感.</p>
-<p>在拿到這枚鏡頭之前, 我手上焦距最長的鏡頭是<a href="/2025-03/TheBigBois/#%E7%95%B0%E8%89%B2AF-D">AF 135&#x2F;2 DC</a>. 但是我從來沒有想過拿它掛機, 畢竟它真的太大太沉. 這幾天我拿這枚Auto 105掛機卻意外發現效果不錯, 它的重量並沒有很沉 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(370g)</span>, 對於我這種不太願意拉近距離拍照的人來說是個很好的捷徑. 之前總擔心對焦失敗的問題似乎也並沒有很嚴重, 大概是這麼多年來我已經完全習慣了手動對焦吧. 說道手動對焦, 我還挺期待<a href="/2025-12/Boryoza/">Zf的手動對焦輔助</a>⋯⋯</p>
-<h3 id="｢試錯者｣-的樂趣"><a href="#｢試錯者｣-的樂趣" class="headerlink" title="｢試錯者｣ 的樂趣"></a>｢試錯者｣ 的樂趣</h3><p>在馬上就要進入2024年的當下, 各種國產 ƒ&#x2F;0.95鏡頭已經層出不窮, 就算是只看尼康自家的大光圈鏡頭, 這枚誕生於1967年的Auto 55mm ƒ&#x2F;1.2都是極有可能被很多人忘卻的一枚 ⸺ 畢竟在它後面就是大名鼎鼎的AI Noct-Nikkor 58mm ƒ&#x2F;1.2 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(1977)</span>. 要說55&#x2F;1.2的光芒完全被58&#x2F;1.2掩蓋也的確是不冤枉, 它們的畫質的確是雲泥之別, 55&#x2F;1.2在光圈全開的狀態下彗差飛起, 尤其是在對無限遠對焦的時候全畫面畫質都無法直視⋯⋯</p>
-<p><a data-flickr-embed="true" href="https://www.flickr.com/photos/geoffreyr/albums/72177720313397009" title="Nikkor 55/1.2"><img src="https://live.staticflickr.com/65535/53397376739_f2ba27a04a_h.jpg" alt="Nikkor 55/1.2"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script></p>
-<center>左右翻頁可以檢視收光圈之後對比效果</center><br/>
-
-
-<p>實際上, 若是看一眼尼康開發大口徑50mm鏡頭的歷史, 就會發現這枚55mm ƒ&#x2F;1.2算是一枚試錯意味非常強烈的鏡頭. 在它之前, 尼康剛剛攻克了50mm ƒ&#x2F;1.4 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(1962)</span>, 對於在標準鏡焦段上製作更大口徑躍躍欲試. 有了這枚55&#x2F;1.2作為試錯的鋪墊, 後來的Noct-Nikkor <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(1977)</span> 便改進了光學公式, 修正了彗差巨大的問題, 使得全開狀態變得可用; 而幾年後 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(1978)</span> 的AI 50mm ƒ&#x2F;1.2更是幾乎完全沿用了55&#x2F;1.2光學公式. 當然, 由於這幾年裡非球面玻璃的研磨､ 校驗技術也得到了長足的進步, 使得Noct 58和50&#x2F;1.2鏡頭可以採用更高精度的非球面鏡片校正相差, 這就顯得55&#x2F;1.2 ｢試錯者｣ 的身份更加醒目了.</p>
-<p>強到沒邊的彗差和近距離攝影時的像差使得全開光圈狀態下在無限遠和極近距離基本上都是無法使用的狀態, 但在人像距離上倒是療效奇好. ƒ&#x2F;1.2大光圈使背景分離度強烈, 雖然彗差強到沒邊, 這枚鏡頭的場曲和球差都意外地控制得很好, 光斑也非常乾淨, 拿來拍夜景人像十分合適. 光圈收到5.6之後拿來應付一下風光拍攝也是可以的, 邊緣銳度其實相當不錯, 但這種狀況下好像沒有特地選擇又大又笨重的它 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(420g)</span> 來掛機的理由⋯⋯? 我的 <a href="/2022-01/Standard-Obsession/#%E4%BE%BF%E5%AE%9C%E5%A4%A7%E7%A2%97%E8%9B%8B%E7%B3%95%E5%A4%B4-AI-Nikkor-50mm-f-1-8S">AI Nikkor 50mm ƒ&#x2F;1.8S</a> <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(1980, 170g)</span> 可香了呢.</p>
-<p class="exif-para"><img src="/2023-12/MoreNikkorVintageLens/dsc08077voigtlander-heliar-40mm--28-asperical_53280396500_o.avif"><small class="exif exif-right"><sup>1</sup><sub>60</sub>s<br>ISO 1600<br>40 mm</small></p>
-<p>最後額外提一句: 這枚鏡頭的對焦環緊實程度比其他尼康手動鏡頭要更強, 幾乎難以用一根手指撥動, 我搜了一下發現這應該是by design而不是個體差, <a href="https://www.kenrockwell.com/nikon/55mm-f12.htm#ergo">即使是更晚的AI版本也是如此</a>. 這既是優點也是缺點, 它可以讓我稍微不用那麼擔心事先調整好的對焦距離被不小心碰歪 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(105&#x2F;2.5那超級絲滑的對焦環的缺點就是很容易不小心碰歪焦距)</span>, 缺點是快速對焦幾乎是不可能完成的任務. </p>
-<h3 id="長盛不衰的微距鏡"><a href="#長盛不衰的微距鏡" class="headerlink" title="長盛不衰的微距鏡"></a>長盛不衰的微距鏡</h3><p>我其實很少拍攝微距. 但是因為最近開始了膠片攝影, 為了翻拍膠片才動起了購買專門的微距鏡的念頭. 既然提到微距和尼克爾, 那第一個在腦海中浮現的候選項自然就是這Micro-Nikkor 55&#x2F;2.8了. 它常年以來都佔據著 ｢最銳利F口鏡頭｣ 的寶座, 而且甚至時至今日仍在生產, 是時候讓我親眼驗證一下這 ｢活著傳奇｣ 了.</p>
-<p><a data-flickr-embed="true" href="https://www.flickr.com/photos/geoffreyr/albums/72177720312104557" title="Nikkor 55/2.8"><img src="https://live.staticflickr.com/65535/53276546369_edb98bb64f_h.jpg" alt="Nikkor 55/2.8"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script></p>
-<p>的確是非常的銳利, 哪怕是在全開光圈的條件下. 很多時候反倒是因為我無法穩定地拍攝而造成了畫面的模糊. 不過只用磨砂玻璃來確認對焦也的確是很不利, 如果Df可以更簡單地更換對焦屏就好了⋯⋯</p>
-<p>說句實話, 我確實不太喜歡這枚鏡頭的外觀. 一來我本就更中意Auto鏡頭的對焦環風格, 二來當時尼康為了宣傳同時期推出的近攝環在55&#x2F;2.8的鏡筒上額外添加了 ｢附帶近攝環之後的放大倍率｣, 於我而言完全是無用資訊且破壞了鏡身的一體感. 不過反正這枚鏡頭作為微距鏡平時也不太可能有機會被用作掛機出門, 所以這點問題倒很容易忍了.</p>
-<p class="exif-para"><img src="/2023-12/MoreNikkorVintageLens/dsc08070voigtlander-heliar-40mm--28-asperical_53272078069_o.avif"><small class="exif exif-right"><sup>1</sup><sub>60</sub>s<br>ISO 640<br>40 mm</small></p>
-<hr>
-<p>最後再來一張我手頭全部F鏡的全家福吧:</p>
-<p class="exif-para"><img src="/2023-12/MoreNikkorVintageLens/grpf0634-enhanced-nr40-2_53279042352_o.avif"><small class="exif exif-right">f/2<br><sup>1</sup><sub>100</sub>s<br>ISO 800<br>40 mm</small></p>
-<p><span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(拍完之後才意識到Voigtländer Ultron 40mm ƒ&#x2F;2 SL被裝在Pen-F上掛機, 忘記拍進來了⋯⋯ 也罷, 它長得太不尼康了就不讓它入鏡了wwwwww)</span></p>
-]]></content>
-      <tags>
-        <tag>gadget</tag>
-        <tag>photography</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>｢理所當然｣ 的水族館</title>
     <url>/2026-11/NakamuraHajimeAquarium/</url>
     <content><![CDATA[<style>
@@ -953,6 +920,39 @@
 <center class="hr">🙛 🙙</center>
 
 <p>回過頭來看, OM-2n在我擁有的機器裡並不是最精密的 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(那榮耀應屬FM3ᴀ)</span>, 亦非最強大的 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(那榮耀非FA莫屬)</span>, 更不是最豪華的 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(那榮耀歸巧思RF)</span>, 甚至也說不上是最怪異的 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(那榮耀 (?) 恐怕只能歸R-D1)</span>, 但如果我心裡沒有裝著什麼明確的目的, 只是想隨意拿一台裝在包裡出門, 我應該會更願意選OM-2n. 米谷先生一生致力於創造 ｢<a href="https://www.olympus.co.jp/technology/museum/camera/lecture/vol7/">讓人們願意隨身攜帶的相機</a>｣, 雖然世間公認他最後依靠XA和mju系列做到了, 但我認為在OM-2n上其實早已完成這任務了. </p>
+]]></content>
+      <tags>
+        <tag>gadget</tag>
+        <tag>photography</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Photography is FUN ⸺ 一些尼康老鏡頭</title>
+    <url>/2023-12/MoreNikkorVintageLens/</url>
+    <content><![CDATA[<p>這一年來我又陸續購入了一些老鏡頭, 其中比較值得一提的是Nikkor-P Auto 1:2.5 f&#x3D;105mm, Nikkor-S･C Auto 55mm ƒ&#x2F;1.2和AI Micro-Nikkor 55mm ƒ&#x2F;2.8 S. 從命名上也可以看出這幾枚鏡頭來自六､ 七十年代, 都是比父上大人還要年長的存在了. 它們都是那個年代裡極具特色的存在, 即使放在今天也絲毫不會過時的有趣鏡頭.</p>
+<h3 id="｢阿富汗少女｣-之前"><a href="#｢阿富汗少女｣-之前" class="headerlink" title="｢阿富汗少女｣ 之前"></a>｢阿富汗少女｣ 之前</h3><p>提到尼康的105mm鏡頭, 大概最為廣為人知的就是拍下了那張著名阿富汗少女肖像的<strong>AI Nikkor 105mm ƒ&#x2F;2.5</strong>. 網上關於她的介紹數不勝數, 它也的確是一枚配得上Steve McCurry的大師之器. 但我手頭的105&#x2F;2.5並不是這枚傳奇鏡頭, 而是在光學設計與外觀上都略有差異的Auto版. Auto版設計的年代更為久遠 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(1966)</span>, 雖然也是五枚鏡片構成, 但構造是三組五片 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(AI版則是四組五片)</span>.</p>
+<p>儘管是六十年代的設計, 但它依然是一枚以今天的目光來看也毫不遜色於真正阿富汗少女鏡的鏡頭. 除了全開光圈時畫面周邊銳度略微下降以及高光處容易產生較為明顯的紫邊之外, 它的各項表現都十分優秀. 不过它也有很符合六十年代老镜头的弱点: 全开光圈时距离越远分辨率下降得越快, 50米开外时主体会显得毛绒绒的, 这时候如果想获得锐利的画面还是收一点光圈才好.</p>
+<p><a data-flickr-embed="true" href="https://www.flickr.com/photos/geoffreyr/albums/72177720313371291" title="Nikkor 105/2.5"><img src="https://live.staticflickr.com/65535/53397363254_cf6ffe676a_h.jpg" alt="Nikkor 105/2.5"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script></p>
+<p>但是Auto鏡頭於我而言最大的優勢其實是外觀 ⸺ Auto版是經典的銀嘴設計, 對焦環也是全金屬齒輪狀凸起, 看起來非常優雅; 而AI版105&#x2F;2.5則改為了黑色鏡筒前端, 對焦環也變成了塑膠顆粒, 多了一些現代感而失去了Auto版的獨特感.</p>
+<p>在拿到這枚鏡頭之前, 我手上焦距最長的鏡頭是<a href="/2025-03/TheBigBois/#%E7%95%B0%E8%89%B2AF-D">AF 135&#x2F;2 DC</a>. 但是我從來沒有想過拿它掛機, 畢竟它真的太大太沉. 這幾天我拿這枚Auto 105掛機卻意外發現效果不錯, 它的重量並沒有很沉 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(370g)</span>, 對於我這種不太願意拉近距離拍照的人來說是個很好的捷徑. 之前總擔心對焦失敗的問題似乎也並沒有很嚴重, 大概是這麼多年來我已經完全習慣了手動對焦吧. 說道手動對焦, 我還挺期待<a href="/2025-12/Boryoza/">Zf的手動對焦輔助</a>⋯⋯</p>
+<h3 id="｢試錯者｣-的樂趣"><a href="#｢試錯者｣-的樂趣" class="headerlink" title="｢試錯者｣ 的樂趣"></a>｢試錯者｣ 的樂趣</h3><p>在馬上就要進入2024年的當下, 各種國產 ƒ&#x2F;0.95鏡頭已經層出不窮, 就算是只看尼康自家的大光圈鏡頭, 這枚誕生於1967年的Auto 55mm ƒ&#x2F;1.2都是極有可能被很多人忘卻的一枚 ⸺ 畢竟在它後面就是大名鼎鼎的AI Noct-Nikkor 58mm ƒ&#x2F;1.2 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(1977)</span>. 要說55&#x2F;1.2的光芒完全被58&#x2F;1.2掩蓋也的確是不冤枉, 它們的畫質的確是雲泥之別, 55&#x2F;1.2在光圈全開的狀態下彗差飛起, 尤其是在對無限遠對焦的時候全畫面畫質都無法直視⋯⋯</p>
+<p><a data-flickr-embed="true" href="https://www.flickr.com/photos/geoffreyr/albums/72177720313397009" title="Nikkor 55/1.2"><img src="https://live.staticflickr.com/65535/53397376739_f2ba27a04a_h.jpg" alt="Nikkor 55/1.2"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script></p>
+<center>左右翻頁可以檢視收光圈之後對比效果</center><br/>
+
+
+<p>實際上, 若是看一眼尼康開發大口徑50mm鏡頭的歷史, 就會發現這枚55mm ƒ&#x2F;1.2算是一枚試錯意味非常強烈的鏡頭. 在它之前, 尼康剛剛攻克了50mm ƒ&#x2F;1.4 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(1962)</span>, 對於在標準鏡焦段上製作更大口徑躍躍欲試. 有了這枚55&#x2F;1.2作為試錯的鋪墊, 後來的Noct-Nikkor <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(1977)</span> 便改進了光學公式, 修正了彗差巨大的問題, 使得全開狀態變得可用; 而幾年後 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(1978)</span> 的AI 50mm ƒ&#x2F;1.2更是幾乎完全沿用了55&#x2F;1.2光學公式. 當然, 由於這幾年裡非球面玻璃的研磨､ 校驗技術也得到了長足的進步, 使得Noct 58和50&#x2F;1.2鏡頭可以採用更高精度的非球面鏡片校正相差, 這就顯得55&#x2F;1.2 ｢試錯者｣ 的身份更加醒目了.</p>
+<p>強到沒邊的彗差和近距離攝影時的像差使得全開光圈狀態下在無限遠和極近距離基本上都是無法使用的狀態, 但在人像距離上倒是療效奇好. ƒ&#x2F;1.2大光圈使背景分離度強烈, 雖然彗差強到沒邊, 這枚鏡頭的場曲和球差都意外地控制得很好, 光斑也非常乾淨, 拿來拍夜景人像十分合適. 光圈收到5.6之後拿來應付一下風光拍攝也是可以的, 邊緣銳度其實相當不錯, 但這種狀況下好像沒有特地選擇又大又笨重的它 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(420g)</span> 來掛機的理由⋯⋯? 我的 <a href="/2022-01/Standard-Obsession/#%E4%BE%BF%E5%AE%9C%E5%A4%A7%E7%A2%97%E8%9B%8B%E7%B3%95%E5%A4%B4-AI-Nikkor-50mm-f-1-8S">AI Nikkor 50mm ƒ&#x2F;1.8S</a> <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(1980, 170g)</span> 可香了呢.</p>
+<p class="exif-para"><img src="/2023-12/MoreNikkorVintageLens/dsc08077voigtlander-heliar-40mm--28-asperical_53280396500_o.avif"><small class="exif exif-right"><sup>1</sup><sub>60</sub>s<br>ISO 1600<br>40 mm</small></p>
+<p>最後額外提一句: 這枚鏡頭的對焦環緊實程度比其他尼康手動鏡頭要更強, 幾乎難以用一根手指撥動, 我搜了一下發現這應該是by design而不是個體差, <a href="https://www.kenrockwell.com/nikon/55mm-f12.htm#ergo">即使是更晚的AI版本也是如此</a>. 這既是優點也是缺點, 它可以讓我稍微不用那麼擔心事先調整好的對焦距離被不小心碰歪 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(105&#x2F;2.5那超級絲滑的對焦環的缺點就是很容易不小心碰歪焦距)</span>, 缺點是快速對焦幾乎是不可能完成的任務. </p>
+<h3 id="長盛不衰的微距鏡"><a href="#長盛不衰的微距鏡" class="headerlink" title="長盛不衰的微距鏡"></a>長盛不衰的微距鏡</h3><p>我其實很少拍攝微距. 但是因為最近開始了膠片攝影, 為了翻拍膠片才動起了購買專門的微距鏡的念頭. 既然提到微距和尼克爾, 那第一個在腦海中浮現的候選項自然就是這Micro-Nikkor 55&#x2F;2.8了. 它常年以來都佔據著 ｢最銳利F口鏡頭｣ 的寶座, 而且甚至時至今日仍在生產, 是時候讓我親眼驗證一下這 ｢活著傳奇｣ 了.</p>
+<p><a data-flickr-embed="true" href="https://www.flickr.com/photos/geoffreyr/albums/72177720312104557" title="Nikkor 55/2.8"><img src="https://live.staticflickr.com/65535/53276546369_edb98bb64f_h.jpg" alt="Nikkor 55/2.8"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script></p>
+<p>的確是非常的銳利, 哪怕是在全開光圈的條件下. 很多時候反倒是因為我無法穩定地拍攝而造成了畫面的模糊. 不過只用磨砂玻璃來確認對焦也的確是很不利, 如果Df可以更簡單地更換對焦屏就好了⋯⋯</p>
+<p>說句實話, 我確實不太喜歡這枚鏡頭的外觀. 一來我本就更中意Auto鏡頭的對焦環風格, 二來當時尼康為了宣傳同時期推出的近攝環在55&#x2F;2.8的鏡筒上額外添加了 ｢附帶近攝環之後的放大倍率｣, 於我而言完全是無用資訊且破壞了鏡身的一體感. 不過反正這枚鏡頭作為微距鏡平時也不太可能有機會被用作掛機出門, 所以這點問題倒很容易忍了.</p>
+<p class="exif-para"><img src="/2023-12/MoreNikkorVintageLens/dsc08070voigtlander-heliar-40mm--28-asperical_53272078069_o.avif"><small class="exif exif-right"><sup>1</sup><sub>60</sub>s<br>ISO 640<br>40 mm</small></p>
+<hr>
+<p>最後再來一張我手頭全部F鏡的全家福吧:</p>
+<p class="exif-para"><img src="/2023-12/MoreNikkorVintageLens/grpf0634-enhanced-nr40-2_53279042352_o.avif"><small class="exif exif-right">f/2<br><sup>1</sup><sub>100</sub>s<br>ISO 800<br>40 mm</small></p>
+<p><span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(拍完之後才意識到Voigtländer Ultron 40mm ƒ&#x2F;2 SL被裝在Pen-F上掛機, 忘記拍進來了⋯⋯ 也罷, 它長得太不尼康了就不讓它入鏡了wwwwww)</span></p>
 ]]></content>
       <tags>
         <tag>gadget</tag>
@@ -1173,96 +1173,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Photography is FUN ⸺ 邁向超廣角 (啟蒙篇)</title>
-    <url>/2025-09/StepIntoUWA1/</url>
-    <content><![CDATA[<p>我對廣角的認知一直都比較曖昧. 一方面是由於手上的裝備影響: 剛剛接觸攝影時, 因為使用具備等效35-105mm鏡頭的佳能<a href="https://global.canon/zh/c-museum/product/dcc507.html">IXUS 50</a>, 對我而言比35mm廣就是廣角了; 後來購入了Dƒ + 50mm套裝, 進入了<a href="/2022-01/Standard-Obsession">50mm舒適圈</a>的我便進一步認為比35mm廣就算<strong>超</strong>廣角. 這種症狀有逐漸惡化的趨勢, 隨著我有一段時間將<a href="/2024-03/EvenMoreNikkorVintageLens/#:~:text=Voigtl%C3%A4nder%20Apo-Skopar%2090mm%20%C6%92/2,8%20SL-IIs">Voigtländer APO-Skopar 90mm ƒ&#x2F;2.8</a>掛機使用, 甚至連40mm都讓我有 ｢這太廣了｣ 感⋯⋯ 另一方面, 我對構圖真的很不擅長, 而焦距越短, 視角越廣, 景深越深, 納入畫面的元素越多, 我就會產生越強烈的 ｢失去控制｣ 感, 而大光圈標準焦和長焦鏡依靠淺景深暴力剔除了大部分我不想看到的元素. 在這種狀況下, 我連35mm都不太願意碰, 更遑論比35mm更廣的各類焦段了. </p>
-<p>我一直以為自己會在50mm舒適圈裡待上一輩子. 不過, 情況在星耀光學公佈他們的28mm ƒ&#x2F;2.8餅乾頭之後開始發生改變. </p>
-<h3 id="開啟廣角之門"><a href="#開啟廣角之門" class="headerlink" title="開啟廣角之門"></a>開啟廣角之門</h3><p>在星耀之前就已經有不少廠商推出超薄鏡頭了, 只是它們基本都是超小光圈廣角鏡, 像質夢迴百年前, 基本可以算是不用開蓋就能拍照的機身蓋 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(它們中的很多也確實是如此宣傳的)</span>. 雖然也不乏<a href="https://phillipreeve.net/blog/review-ms-optics-28mm-2-0-apoqualia/">宮崎光學 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(MS-Optics)</span> 28mm ƒ&#x2F;2 Apoqualia</a> 這樣具備超大光圈的異類, 但宮崎光學的售價遠遠超過我能負擔的範圍, 我也只能望洋興嘆. </p>
-<p>這種狀況一直持續到了2023年, 星耀光學發表了這枚<strong>Brightin Star 28mm ƒ&#x2F;2.8 XSlim Pro-M</strong>餅乾頭. 在此之前我對星耀的印象還停留在<del>生產便宜垃圾鏡頭的標準中國光學公司</del> <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(TBH他們的catalogue除了這枚鏡頭之外也的確是完美符合這個印象)</span>, 而這枚鏡黑漆黃銅, 身形纖薄, 造型精緻, 令我大感驚豔, 考慮到它的體型能讓我把α7C與Hexar RF變成口袋機 &amp; 在R-D1上還能化身42mm標準鏡, 我頭一次產生了邁向廣角的衝動. </p>
-<p class="exif-duo-src"><img src="/2025-09/StepIntoUWA1/XSlimOnZf.avif" alt="XSlim on Zƒ _gallery &lt;"><small class="exif exif-gallery-left">f/2.8<br><sup>1</sup><sub>30</sub>s<br>ISO 320<br>18.3 mm</small> </p>
-<p class="exif-duo-src"><img src="/2025-09/StepIntoUWA1/XSlimOnM.avif" alt="Xslim on M10-P Safari _gallery &gt;"><small class="exif exif-gallery-right">f/2<br><sup>1</sup><sub>60</sub>s<br>ISO 800<br>35 mm</small></p><div class="exif-duo exif-duo--gallery"><small class="exif-duo__l">f/2.8<br><sup>1</sup><sub>30</sub>s<br>ISO 320<br>18.3 mm</small><small class="exif-duo__r">f/2<br><sup>1</sup><sub>60</sub>s<br>ISO 800<br>35 mm</small></div>
-<p>在這枚鏡頭之前, 我手上最薄的鏡頭當屬<a href="/2022-09/Standard-Obsession-2/">Voigtländer Heliar 40mm ƒ&#x2F;2.8</a> ⸺ 這還是犧牲了對焦機構, 使用沉胴 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(鏡身能夠沉入機身)</span> 設計, 才做到了<strong>14mm</strong>的厚度 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(收縮時)</span>. 而星耀在沒有犧牲對焦機構, 不需要沉胴的前提下, 做到了驚人的<strong>9.9mm</strong>厚度! 這比起前輩的宮崎28&#x2F;2 Apoqualia的<strong>9mm</strong>已經幾乎沒有差別了. 而且星耀這枚鏡的工藝是黃銅黑漆, 質感較宮崎的鋁合金更顯精緻. 拿到手體驗也確實符合預期, 輕薄卻紮實, 除改變光圈的操作因為實在沒空間放下更大光圈環而需要用指甲摳光圈環確實略有不便之外, 無論是裝卸鏡頭還是對焦都沒有因為極致輕薄遭到妥協. </p>
-<p class="exif-duo-src"><img src="/2025-06/TripToTokyo2025JunPart1/KeioSt.avif" alt="慶應旁的道路 _gallery &lt;"><small class="exif exif-gallery-left">f/2.5<br><sup>1</sup><sub>15</sub>s<br>ISO 200<br>28 mm</small></p>
-<p class="exif-duo-src"><img src="/2025-06/TripToTokyo2025JunPart1/Tsunokuniya.avif" alt="津國屋 _gallery &gt;"><small class="exif exif-gallery-right">f/2.5<br><sup>1</sup><sub>15</sub>s<br>ISO 400<br>28 mm</small></p><div class="exif-duo exif-duo--gallery"><small class="exif-duo__l">f/2.5<br><sup>1</sup><sub>15</sub>s<br>ISO 200<br>28 mm</small><small class="exif-duo__r">f/2.5<br><sup>1</sup><sub>15</sub>s<br>ISO 400<br>28 mm</small></div>
-<p>當然, 極致輕薄不可能完全沒有代價⋯⋯ 這枚鏡頭作為全幅廣角, 像質在APS-C範圍之外基本上只起到氛圍襯托的作用, 哪怕是收光圈也無法改善, 基本告別風光攝影了. 但! 我逃避廣角最大的理由就畫面中出現元素太多令我難以控制, 而在星耀28&#x2F;2.8中, 畫面周邊由於像質跌落而融化為扭曲背景效果於我反而是救贖, 這 ｢缺陷｣ <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(讀作 ｢特性｣)</span> 讓畫面重點自然地被限制到中心區域, 我便不需要過於在乎周邊區域是否有異物闖入畫面了. 鏡頭的鍍膜技術也和其他國產鏡頭一樣屬於弱項, 遇到逆光就會出現很顯著的眩光和耀斑, 然而在夜間運用得當的話反而能為畫面增加一些風味. </p>
-<p class="exif-para"><img src="/Frames/Events/Tokyo2025jun/tsugaku.avif" alt="通學路"><small class="exif exif-right"><sup>1</sup><sub>1200</sub>s<br>ISO 200</small></p>
-<p>當在APS-C機器上使用時, 這枚鏡就變成了等效42mm的準標準鏡了, 用起來完全在我的舒適區內, 配合R-D1時彷彿在用旁軸GR3x, 無比順手. 由於被放棄的全幅邊緣被裁掉了, 且R-D1本來畫素就不密集掩蓋了很多光學問題, 這使用場景下全畫面質素都算不錯, 完全可堪日用. </p>
-<p class="exif-para"><img src="/2025-09/StepIntoUWA1/XSlimOnRD1.avif" alt="裝著在R-D1上的樣子"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>20</sub>s<br>ISO 125<br>40 mm</small></p>
-<p>這枚鏡在原廠狀態下還有一個缺陷, 就是鏡頭蓋 ⸺ 原裝的鏡頭蓋是一枚硬幣般螺紋旋入式的銅錠, 質感確實是很好, 但旋入式設計令使用非常不便, 我使用的頭兩個月就不知道掉了多少次, 好在最後沒有滾進下水道丟失⋯⋯ 後來官方大概是聽到了使用者們的抱怨, 推出了超薄UV附件補救, 很大程度上替代了這枚鏡頭蓋, 我就把鏡頭蓋收進了<a href="https://sola-she.booth.pm/items/4704013">專門存放不常用配件的小盒子</a>裡. </p>
-<p>俗話說最好的相機就是你手上的相機, 星耀28&#x2F;2.8提供了與我手頭其他鏡頭截然不同的體驗, 並讓那些本來體型就不大的微單 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(除了α7C系列之外, 還有Sigma BF與Panasonic S9)</span> 以完全可以使用的狀態被裝進口袋 ⸺ Voigtländer 40&#x2F;2.8需要縮起鏡頭才能裝進口袋所以不算完全可以使用的狀態 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(當然牛仔褲這樣緊身的還是不要考慮了⋯⋯)</span>, 極大減輕了攜帶相機的壓力, 也為我開啟了廣角世界之門, 可算近幾年來我最中意的國產鏡頭. </p>
-<h3 id="邁向更美貌"><a href="#邁向更美貌" class="headerlink" title="邁向更美貌"></a>邁向更美貌</h3><p class="exif-para"><img src="/2025-09/StepIntoUWA1/Logo.avif" alt="Ultron 28/1.9 on Hexar"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>500</sub>s<br>ISO 640<br>65 mm</small></p>
-<p>在<a href="https://novadng.studio/2024-10/TripToTokyo1/">東京Camera</a>看到這枚Voigtländer Ultron 28mm ƒ&#x2F;1.9 LTM之前, 我是萬萬不會想到自己有朝一日居然會購買第二枚28mm廣角鏡的. 然而, 你知道的, 我對長得好看的鏡頭向來沒有抵抗力⋯⋯ </p>
-<p class="exif-para"><img src="/2025-09/StepIntoUWA1/Drumstick.avif" alt="Drumstick!"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>125</sub>s<br>ISO 100<br>65 mm</small></p>
-<p>這枚鏡外觀和操控上最大的特色就是附帶了一根雞腿 ⸺ 可拆卸的對焦撥杆. 很多徠卡鏡頭都有輔助對焦指柄, 但指柄更適合精細調焦使用, 對於28mm和潛在的更重視街拍的需求而言, 撥杆在速度上要強得多 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(而且平時沒事撫摸一下也是極好的)</span>. 這根雞腿被設計為可以拆式, 表示我也可以按照自己的喜好去安裝其他帶有3mm螺紋的杆子 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(我這根搞不好就是東京Camera換的並非原裝⋯⋯)</span>, 我看到有人文攝影家會使用很長的直杆子, 應該是為了極致的zone focus速度進行的改造吧. 不過得小心放在包裡雞腿脫落. 我將本鏡從日本帶回時就掉在包裡了, 還好後來找到, 於是我就用了一點點loctite來一勞永逸. </p>
-<p class="exif-para"><img src="/2025-09/StepIntoUWA1/Hood.avif" alt="Hammered texture"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>125</sub>s<br>ISO 640<br>65 mm</small></p>
-<p>外觀上的另一大特色就是錘紋遮光罩. 二十一世紀初確善能製造的很多鏡頭都附帶了錘紋遮光罩, 我手上的另一枚Voigtländer Macro APO-Lanthar 125mm ƒ&#x2F;2.5也附帶了方形的錘紋遮光罩, 先前介紹過的<a href="/2025-03/TheBigBois/#%E7%95%B0%E8%89%B2AF-D">尼康AF DC-Nikkor 135mm ƒ&#x2F;2D</a>機身也用了錘紋處理, 只不過錘紋的紋理與確善能的略有不同. 錘紋質感無論是視覺還是觸覺上都無與倫比, 極具特色, 很可惜在更現代的鏡頭上幾乎無法看到這樣的表面工藝了. 這枚遮光罩既不是用螺紋旋入, 也不是卡口裝著, 而是用螺絲夾緊固定, 裝卸上便利性介於卡口和旋入之間, 不過我基本上不拆所以不是很在意. </p>
-<p class="exif-duo-src"><img src="/2025-09/StepIntoUWA1/Cityriver.avif" alt="Cityriver _gallery &lt;"><small class="exif exif-gallery-left">f/2.8<br>1s<br>ISO 400<br>25 mm</small></p>
-<p class="exif-duo-src"><img src="/Frames/Events/Tokyo2024/rainystreet.avif" alt="Tachiaigawa After Rain _gallery &gt;"><small class="exif exif-gallery-right">f/2.8<br><sup>1</sup><sub>25</sub>s<br>ISO 100<br>25 mm</small></p><div class="exif-duo exif-duo--gallery"><small class="exif-duo__l">f/2.8<br>1s<br>ISO 400<br>25 mm</small><small class="exif-duo__r">f/2.8<br><sup>1</sup><sub>25</sub>s<br>ISO 100<br>25 mm</small></div>
-<p class="exif-para"><img src="/2025-09/StepIntoUWA1/Overcross.avif" alt="Overcross"><small class="exif exif-right">f/2.8<br>4s<br>ISO 100<br>25 mm</small></p>
-<p>這枚鏡頭在成像上和星耀既相似又不同: 光圈全開時和星耀相似, 因為場曲非常嚴重造成畫面中心銳利邊緣混沌, 但收光圈到ƒ&#x2F;8時, 全畫面都處於景深內, 邊緣也變得可用了. 如果你也在用低畫素機或者膠片, 那麼收至ƒ&#x2F;11時哪怕是最邊角也已經相當不錯. 作為25年前設計的鏡頭, 它的鍍膜技術並不比23年才上市的星耀差, 甚至在夜晚街道上能拍出比星耀乾淨得多的畫面. </p>
-<p class="exif-para"><img src="/Frames/Events/Tokyo2024/nightscape.avif" alt="Cityriver Skytree"><small class="exif exif-right">f/2.8<br>1s<br>ISO 400<br>25 mm</small></p>
-<center>ƒ/4樣片. 可以很明顯看出畫面邊緣由於場曲和彗差造成的像質衰減</center><br/>
-
-<p>若是要論像質, 這枚鏡會被更新的Voigtländer Ultron 28mm ƒ&#x2F;2 Mk Ⅱ打得找不著北, 而ƒ&#x2F;2 Mk Ⅱ甚至只有不到ƒ&#x2F;1.9一半的長度. 但是, 新ƒ&#x2F;2的設計和畫質雖然都很好, 卻都沒那麼有特色 ⸺ 設計上, 近幾年確善能推出的Ultron鏡都採用了家族化的設計語言, 一眼看去很難判斷出眼前的鏡是28mm, 35mm還是50mm; 遮光罩也變成很普通的和徠卡一樣的款式, 雖然對旁軸取景器的遮擋有所減少, 但毫無個性可言了 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(而且還得單獨購買! 太黑心啦!)</span>. </p>
-<p class="exif-para" data-xpan><img src="/2025-09/StepIntoUWA1/Crossroad.avif" alt="Crossroad"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>13</sub>s<br>ISO 250<br>25 mm</small></p>
-<p class="exif-para" data-xpan><img src="/2025-09/StepIntoUWA1/Tachiaigawa.avif" alt="Tachiaigawa"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>13</sub>s<br>ISO 360<br>25 mm</small></p>
-<center>現代福倫達極具特色的十片直邊光圈葉片, 略微收光圈 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(樣圖為ƒ/2.8)</span> 即可獲得非常漂亮的星芒</center><br/>
-
-<p>即便這枚28&#x2F;1.9如此美好,  攜帶單機單鏡出門若需要選擇廣角鏡, 我總會更優先考慮薄若無物的星耀28&#x2F;2.8. 話雖如此, 一年99% 時間裡我的掛機鏡仍舊是Voigtländer 40&#x2F;2.8… 突破舒適圈, 果然不是那麼簡單的事情啊. </p>
-<hr>
-<p>由於寫著寫著突然發現本作總長度恐怕要突破六千字大關, 為便於閱讀我將拆分為三篇成為一個系列, 本篇為開端的啟蒙篇.</p>
-]]></content>
-      <tags>
-        <tag>gadget</tag>
-        <tag>photography</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Photography is FUN ⸺ 邁向超廣角 (試煉篇)</title>
-    <url>/2025-09/StepIntoUWA2/</url>
-    <content><![CDATA[<blockquote>
-<p>由於寫著寫著突然發現本篇長度恐怕要突破六千字大關, 為便於閱讀我將拆分為三篇, 本篇為承上啟下的試煉篇, 前續<a href="/2025-09/StepIntoUWA1">啟蒙篇</a>後接<a href="/2025-09/StepIntoUWA3">終局篇</a>.</p>
-</blockquote>
-<h3 id="28-→-24-→-21"><a href="#28-→-24-→-21" class="headerlink" title="28 → 24 → 21"></a>28 → 24 → 21</h3><p>自從用星耀28&#x2F;2.8開啟了超廣角的大門, 我就開始逐漸接受了超廣角這個設定 ⸺ 在這個狀態下我並不需要糾結於自己不擅長作減法的弱點, 儘量收入更多元素反而成為了手段, 由此造成混沌成為了目的. 自然而然地, 我又購入了<a href="/2024-03/EvenMoreNikkorVintageLens/#%E6%B5%AE%E5%8B%95%E9%8F%A1%E7%B5%84%E5%A4%A7%E5%89%8D%E8%BC%A9">Nikkor-N･C Auto 1:2.8 f&#x3D;24mm</a>與<a href="/2025-03/OMthePetit/">Olympus H.Zuiko Auto-W 24mm ƒ&#x2F;2.8</a>並使用了很長時間. 然而當下很多手機上都已經配備24mm等效的鏡頭作為主攝像頭, 作為特化鏡頭, 28mm與24mm在廣角的衝擊力上已經無法與手機拉開差距. 自然而然我開始把目光投向21mm段. 一番研究後, 秉承著優先選擇小鏡頭的原則, 我看上了福倫達這枚<strong>Color-Skopar 21mm ƒ&#x2F;4 P</strong>. </p>
-<p><img src="https://novadng.studio/2025-03/TheBigBois/21mm.avif" alt="21mm comparison"></p>
-<center>裝著20/3.5的FM3ᴀ與裝著21/4的Hexar RF. 旁軸相機上基本找不到帶21mm線框的, 只能靠外接取景器了</center><br/>
-
-<p>雖然在介紹尼康<a href="/2025-03/TheBigBois/#21%E7%9A%84%E4%BB%A3%E5%83%B9">20&#x2F;3.5</a>的時候提過一嘴, 不過這段時間我對21&#x2F;4P的印象有所改觀. 先前對21&#x2F;4P有場曲 &amp; 銳度糟糕的印象, 蓋因絕大多數時間都是接在索尼α7C上使用, 索尼CMOS的濾鏡組厚度太大導致了場曲加劇, 邊緣像質急劇跌落. 在尼康Zƒ上使用時, 哪怕是全開光圈邊緣像質也算可用, 收到ƒ&#x2F;8後甚至邊角也細節豐富, 可堪風光大任了. </p>
-<p><a data-flickr-embed="true" href="https://www.flickr.com/photos/geoffreyr/53192350259/in/album-721777/20311137131/" title="DSC07401Voigtländer Color-Skopar 21mm ƒ-4 P"><img src="https://live.staticflickr.com/65535/53192350259_f560550072_b.jpg" alt="DSC07401Voigtländer Color-Skopar 21mm ƒ-4 P"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script></p>
-<center> 在索尼相機上即使收縮光圈至ƒ/8也相當糟糕的邊角使其難擔風光攝影大任</center><br/>
-
-<p class="exif-para"><img src="/2025-09/StepIntoUWA2/Fishing.avif" alt="Fishing"><small class="exif exif-right">f/4<br><sup>1</sup><sub>4000</sub>s<br>ISO 100<br>21 mm</small></p>
-<center>在尼康Zƒ上邊角像質就好了很多, 這是ƒ/4時的樣子</center><br/>
-
-<p>當在Hexar RF上使用時, 雖需要配合外接觀景器來使用略嫌不便, 像質卻完全可以接受, 超廣角帶來的寬大景深也讓普通拍攝相當輕鬆, 使用體驗很好 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(順帶一提, 這枚外接觀景器來自<a href="https://cn.ttartisan.com/?viewfinder-12/231.html">TTArtisan</a>, 做工紮實, 像質也算通透, 價格還挺便宜, 可惜當下已經下架了⋯⋯)</span>. 於是這枚鏡頭終於從冷宮中重見天日, 令我有些慶幸當時沒有直接選擇把它賣掉. </p>
-<p class="exif-para"><img src="/2025-09/StepIntoUWA2/21PonZf.avif" alt="21/4P on Zƒ"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>30</sub>s<br>ISO 250<br>18.3 mm</small></p>
-<p>它的身形雖不及星耀28&#x2F;2.8那般小巧, 但也已經足夠玲瓏, 我曾試過將Hexar RF + 21&#x2F;4P作為平時放在包裡攜帶的相機, 改變了心態後使用廣角鏡於我也不再有壓力, 很多日常隨處可見的場景用它拍攝時都會因為視角改變而帶上一絲魄力. 可惜它雖成功從冷宮脫身, 我卻已經開始往更廣的視角窺探⋯⋯ </p>
-<h3 id="變寬超廣也算超廣-代餐寬幅也算XPan"><a href="#變寬超廣也算超廣-代餐寬幅也算XPan" class="headerlink" title="變寬超廣也算超廣, 代餐寬幅也算XPan"></a>變寬超廣也算超廣, 代餐寬幅也算XPan</h3><p>在往更廣的焦距探索前, 一家國產光學廠商<strong>思銳</strong>推出了Z卡口的變寬鏡頭先轉移了我的注意. 印象裡思銳一直是一家周邊廠, 但19~20年左右突然在變寬電影鏡頭領域發力, 憑藉平價變寬電影鏡頭進入更多人視野. 我雖對電影拍攝沒興趣, 但當思銳於2023年公佈 ｢土星｣ 系列全畫幅1.6×變寬鏡頭, 很多人意識到在3:2的全幅相機上了1.6×鏡頭拍攝, 還原後的照片比例就很接近<a href="https://www.hasselblad.com/about/history/xpan/">XPan</a>畫幅 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(<code>5.76:2.4</code> 對XPan的 <code>6.5:2.4</code> )</span>. 這讓早對XPan垂涎已久的我興味盎然: 能夠以一枚鏡實現超廣角 + XPan, 天下竟有這等好事? </p>
-<p class="exif-para"><img src="/2025-09/StepIntoUWA2/SiruiOnZf.avif" alt="Sirui 35mm on Zƒ"><small class="exif exif-right">f/1.6<br><sup>1</sup><sub>122</sub>s<br>ISO 50<br>5.1 mm</small></p>
-<p>我購入的這枚鏡是 ｢土星｣ 系列中最廣的<strong>Sirui Saturn 35mm T&#x2F;2.9 1.6x Anamorphic</strong>, 拉伸完後等效約22mm. 如宣傳所說, 這枚鏡的確相當輕巧, 但手感並不廉價, 做工紮實, 設計上唯一的美中不足是因為Z口直徑過大導致鏡頭尾部有個突兀的擴張. </p>
-<p class="exif-para" data-xpan><img src="/2025-09/StepIntoUWA2/Airport.avif" alt="Airport"><small class="exif exif-right">f/4<br><sup>1</sup><sub>30</sub>s<br>ISO 100<br>35 mm</small></p>
-<p>然而上手使用便發現, 作為無觸點純手動鏡, 在Zƒ上對焦必須依賴畫面放大與峰值, 拍攝時確定焦點多少還是有些不便, 面對取景器中被擠壓的畫面構圖也更加燒腦 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(目前似乎只有松下的相機提供了機內還原畫面比例的功能, 要麼就是專門的電影機)</span>, 這使得實際的拍攝體驗與XPan <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(旁軸測距黃斑聯動對焦, 取景器中可直接觀察寬幅畫面)</span> 可說天差地別. 此外, 它的畸變也相當狂放, 因變寬鏡頭特性在不同軸向上形態各異, 後期校正難如登天, 我只能儘量避免拍攝縱向垂直線條很多的場景來揚長避短⋯⋯</p>
-<p class="exif-para"><img src="/2025-09/StepIntoUWA2/21mmPos1.avif" alt="21mm"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>2000</sub>s<br>ISO 100<br>21 mm</small></p>
-<p class="exif-para"><img src="/2025-09/StepIntoUWA2/21mmPos1Crop.avif" alt="21mm Cropped to XPan"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>2000</sub>s<br>ISO 100<br>21 mm</small></p>
-<p class="exif-para"><img src="/2025-09/StepIntoUWA2/35mmPos1.avif" alt="35mm Desqueezed"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>2000</sub>s<br>ISO 100<br>35 mm</small></p>
-<center>從上到下分別是福倫達21/4, 21/4裁切至XPan比例, 思銳35mm拉伸還原. 下同</center><br/>
-
-<p>由於變寬鏡頭實際上只做了一個軸向的壓縮, 所以在沒被壓縮的那一邊依然保留著35mm的透視, 只有長邊會被拉伸出相當於22mm的廣角. 這意味著還原後的照片基本等於拿22mm鏡頭進行XPan裁切. 但是, 我用21&#x2F;4拍攝的照片有更大的裁切空間, 35&#x2F;2.9卻沒有, 那麼 ⸺ 為什麼我不在拍攝時就用21&#x2F;4呢? T&#x2F;2.9比起ƒ&#x2F;4只有一檔的通光量&#x2F;景深差距而已呢. 更何況由於畸變難以校正, 使用場景便受到更大限制. 雖說拉伸之後效果確實挺像是那麼一回事的, 而且順便還可以享受到一些變寬鏡頭的特性 ⸺ 比如縱向拉長的焦外光斑和強光源出現時畫面上的橫向耀斑 ⸺ 但要處理變寬照片實在太麻煩了, 蓋因Lightroom不能直接拉伸照片, 每張圖片我都得用其他工具拉寬後再倒回Lightroom處理, 讓分享門檻一下高了很多. </p>
-<p class="exif-para"><img src="/2025-09/StepIntoUWA2/21mmPos2.avif" alt="21mm"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>1000</sub>s<br>ISO 100<br>21 mm</small></p>
-<p class="exif-para"><img src="/2025-09/StepIntoUWA2/21mmPos2Crop.avif" alt="21mm Cropped to XPan"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>1000</sub>s<br>ISO 100<br>21 mm</small></p>
-<p class="exif-para"><img src="/2025-09/StepIntoUWA2/35mmPos2.avif" alt="35mm Desqueezed"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>2000</sub>s<br>ISO 100<br>35 mm</small></p>
-<p>透過這些例圖, 也很容易能看出這枚鏡的色溫與福倫達21&#x2F;4差別巨大. 電影鏡頭一般都是和同系列鏡頭一起使用, 所以只要土星系列的鏡頭都保持這樣的色溫對於它的目標受眾就不是問題; 而對於拍攝靜態照片的用家而言, 反正拍了之後無論如何都要後期拉伸, 順手調整一下色溫也並不會增加麻煩程度. 另外, 雖然是完全相同機位拍攝, 但21&#x2F;4的照片裁切時我選擇保留塔的完整度而捨棄前景地面, 當然我也可以選擇保留更多地面來營造廣闊空間感, 若使用35&#x2F;2.9就無法這麼做. </p>
-<p class="exif-para"><img src="/2025-09/StepIntoUWA2/21mmPos3.avif" alt="21mm"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>500</sub>s<br>ISO 100<br>21 mm</small></p>
-<p class="exif-para"><img src="/2025-09/StepIntoUWA2/21mmPos3Crop.avif" alt="21mm Cropped to XPan"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>500</sub>s<br>ISO 100<br>21 mm</small></p>
-<p class="exif-para"><img src="/2025-09/StepIntoUWA2/35mmPos3.avif" alt="35mm Desqueezed"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>500</sub>s<br>ISO 100<br>35 mm</small></p>
-<p>這枚鏡頭雖然很輕, 但長度和我的長焦鏡頭差不多, 攜帶起來還是略佔地方, 所以我很少帶它出門, 沒有用它拍攝很多照片. 雖然我是抱著想要填補對XPan的渴望購入此鏡, 但使用後反而使我對XPan的渴望更加強烈, 可以說南轅北轍. 話雖如此, 變寬鏡頭的確有其獨特的魅力, 我還是打算留下它並在適當的場合讓它出場, 繼續體驗變寬攝影的樂趣 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(與痛苦)</span>. </p>
-]]></content>
-      <tags>
-        <tag>gadget</tag>
-        <tag>photography</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Photography is FUN ⸺ Standard Obsession</title>
     <url>/2022-01/Standard-Obsession/</url>
     <content><![CDATA[<p>就在不久之前, 我拿到了心心念念的Voigtlander 40&#x2F;2, 这是我手头第八个 ｢标准焦段｣ 的镜头了 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(如果不算SX-70的等效60mm镜头的话)</span> ⸺ 之前的分别是Nikkor 50&#x2F;1.8G, Ricoh GR IIIx, Nikkor AI-S 50&#x2F;1.8, Nikkor 45&#x2F;2.8P, Zeiss ZM 50&#x2F;1.5, Helios-44 58&#x2F;2, Pentax 43&#x2F;1.9. 用了这么久这些 ｢标准镜头｣, 我觉得可以写篇文章谈谈他们了. </p>
@@ -1350,6 +1260,96 @@
 <p>但是它在光圈上还有个优点: 它有着独特的光圈叶片设计, 让它在ƒ&#x2F;5.6时也可以呈现圆形光圈, 如果你对圆形bokeh ball有奇怪的追求的话, 这枚镜头应该会非常对你的胃口. </p>
 <p class="exif-para"><img src="/2022-01/Standard-Obsession/voigtlander-402_51806487157_o.avif"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>80</sub>s<br>ISO 800<br>26 mm</small></p>
 <h3 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h3><p>以上就是我目前收集的 ｢标准镜头｣ 们了, 如果还有机会的话我希望可以买到<a href="/2022-09/Standard-Obsession-2/#%E7%BE%8E%E8%B2%8C%E9%AB%98%E5%B3%B0%E4%B8%8E%E4%BD%8E%E8%B0%B7-Voigtlander-Nokton-50-1-5-%E2%85%A0-%E2%85%A1-MC-VM">福伦达Nokton 50&#x2F;1.5 VM</a>, 不过这个需求并没有很强烈, 不知何时才会成真. </p>
+]]></content>
+      <tags>
+        <tag>gadget</tag>
+        <tag>photography</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Photography is FUN ⸺ 邁向超廣角 (啟蒙篇)</title>
+    <url>/2025-09/StepIntoUWA1/</url>
+    <content><![CDATA[<p>我對廣角的認知一直都比較曖昧. 一方面是由於手上的裝備影響: 剛剛接觸攝影時, 因為使用具備等效35-105mm鏡頭的佳能<a href="https://global.canon/zh/c-museum/product/dcc507.html">IXUS 50</a>, 對我而言比35mm廣就是廣角了; 後來購入了Dƒ + 50mm套裝, 進入了<a href="/2022-01/Standard-Obsession">50mm舒適圈</a>的我便進一步認為比35mm廣就算<strong>超</strong>廣角. 這種症狀有逐漸惡化的趨勢, 隨著我有一段時間將<a href="/2024-03/EvenMoreNikkorVintageLens/#:~:text=Voigtl%C3%A4nder%20Apo-Skopar%2090mm%20%C6%92/2,8%20SL-IIs">Voigtländer APO-Skopar 90mm ƒ&#x2F;2.8</a>掛機使用, 甚至連40mm都讓我有 ｢這太廣了｣ 感⋯⋯ 另一方面, 我對構圖真的很不擅長, 而焦距越短, 視角越廣, 景深越深, 納入畫面的元素越多, 我就會產生越強烈的 ｢失去控制｣ 感, 而大光圈標準焦和長焦鏡依靠淺景深暴力剔除了大部分我不想看到的元素. 在這種狀況下, 我連35mm都不太願意碰, 更遑論比35mm更廣的各類焦段了. </p>
+<p>我一直以為自己會在50mm舒適圈裡待上一輩子. 不過, 情況在星耀光學公佈他們的28mm ƒ&#x2F;2.8餅乾頭之後開始發生改變. </p>
+<h3 id="開啟廣角之門"><a href="#開啟廣角之門" class="headerlink" title="開啟廣角之門"></a>開啟廣角之門</h3><p>在星耀之前就已經有不少廠商推出超薄鏡頭了, 只是它們基本都是超小光圈廣角鏡, 像質夢迴百年前, 基本可以算是不用開蓋就能拍照的機身蓋 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(它們中的很多也確實是如此宣傳的)</span>. 雖然也不乏<a href="https://phillipreeve.net/blog/review-ms-optics-28mm-2-0-apoqualia/">宮崎光學 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(MS-Optics)</span> 28mm ƒ&#x2F;2 Apoqualia</a> 這樣具備超大光圈的異類, 但宮崎光學的售價遠遠超過我能負擔的範圍, 我也只能望洋興嘆. </p>
+<p>這種狀況一直持續到了2023年, 星耀光學發表了這枚<strong>Brightin Star 28mm ƒ&#x2F;2.8 XSlim Pro-M</strong>餅乾頭. 在此之前我對星耀的印象還停留在<del>生產便宜垃圾鏡頭的標準中國光學公司</del> <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(TBH他們的catalogue除了這枚鏡頭之外也的確是完美符合這個印象)</span>, 而這枚鏡黑漆黃銅, 身形纖薄, 造型精緻, 令我大感驚豔, 考慮到它的體型能讓我把α7C與Hexar RF變成口袋機 &amp; 在R-D1上還能化身42mm標準鏡, 我頭一次產生了邁向廣角的衝動. </p>
+<p class="exif-duo-src"><img src="/2025-09/StepIntoUWA1/XSlimOnZf.avif" alt="XSlim on Zƒ _gallery &lt;"><small class="exif exif-gallery-left">f/2.8<br><sup>1</sup><sub>30</sub>s<br>ISO 320<br>18.3 mm</small> </p>
+<p class="exif-duo-src"><img src="/2025-09/StepIntoUWA1/XSlimOnM.avif" alt="Xslim on M10-P Safari _gallery &gt;"><small class="exif exif-gallery-right">f/2<br><sup>1</sup><sub>60</sub>s<br>ISO 800<br>35 mm</small></p><div class="exif-duo exif-duo--gallery"><small class="exif-duo__l">f/2.8<br><sup>1</sup><sub>30</sub>s<br>ISO 320<br>18.3 mm</small><small class="exif-duo__r">f/2<br><sup>1</sup><sub>60</sub>s<br>ISO 800<br>35 mm</small></div>
+<p>在這枚鏡頭之前, 我手上最薄的鏡頭當屬<a href="/2022-09/Standard-Obsession-2/">Voigtländer Heliar 40mm ƒ&#x2F;2.8</a> ⸺ 這還是犧牲了對焦機構, 使用沉胴 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(鏡身能夠沉入機身)</span> 設計, 才做到了<strong>14mm</strong>的厚度 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(收縮時)</span>. 而星耀在沒有犧牲對焦機構, 不需要沉胴的前提下, 做到了驚人的<strong>9.9mm</strong>厚度! 這比起前輩的宮崎28&#x2F;2 Apoqualia的<strong>9mm</strong>已經幾乎沒有差別了. 而且星耀這枚鏡的工藝是黃銅黑漆, 質感較宮崎的鋁合金更顯精緻. 拿到手體驗也確實符合預期, 輕薄卻紮實, 除改變光圈的操作因為實在沒空間放下更大光圈環而需要用指甲摳光圈環確實略有不便之外, 無論是裝卸鏡頭還是對焦都沒有因為極致輕薄遭到妥協. </p>
+<p class="exif-duo-src"><img src="/2025-06/TripToTokyo2025JunPart1/KeioSt.avif" alt="慶應旁的道路 _gallery &lt;"><small class="exif exif-gallery-left">f/2.5<br><sup>1</sup><sub>15</sub>s<br>ISO 200<br>28 mm</small></p>
+<p class="exif-duo-src"><img src="/2025-06/TripToTokyo2025JunPart1/Tsunokuniya.avif" alt="津國屋 _gallery &gt;"><small class="exif exif-gallery-right">f/2.5<br><sup>1</sup><sub>15</sub>s<br>ISO 400<br>28 mm</small></p><div class="exif-duo exif-duo--gallery"><small class="exif-duo__l">f/2.5<br><sup>1</sup><sub>15</sub>s<br>ISO 200<br>28 mm</small><small class="exif-duo__r">f/2.5<br><sup>1</sup><sub>15</sub>s<br>ISO 400<br>28 mm</small></div>
+<p>當然, 極致輕薄不可能完全沒有代價⋯⋯ 這枚鏡頭作為全幅廣角, 像質在APS-C範圍之外基本上只起到氛圍襯托的作用, 哪怕是收光圈也無法改善, 基本告別風光攝影了. 但! 我逃避廣角最大的理由就畫面中出現元素太多令我難以控制, 而在星耀28&#x2F;2.8中, 畫面周邊由於像質跌落而融化為扭曲背景效果於我反而是救贖, 這 ｢缺陷｣ <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(讀作 ｢特性｣)</span> 讓畫面重點自然地被限制到中心區域, 我便不需要過於在乎周邊區域是否有異物闖入畫面了. 鏡頭的鍍膜技術也和其他國產鏡頭一樣屬於弱項, 遇到逆光就會出現很顯著的眩光和耀斑, 然而在夜間運用得當的話反而能為畫面增加一些風味. </p>
+<p class="exif-para"><img src="/Frames/Events/Tokyo2025jun/tsugaku.avif" alt="通學路"><small class="exif exif-right"><sup>1</sup><sub>1200</sub>s<br>ISO 200</small></p>
+<p>當在APS-C機器上使用時, 這枚鏡就變成了等效42mm的準標準鏡了, 用起來完全在我的舒適區內, 配合R-D1時彷彿在用旁軸GR3x, 無比順手. 由於被放棄的全幅邊緣被裁掉了, 且R-D1本來畫素就不密集掩蓋了很多光學問題, 這使用場景下全畫面質素都算不錯, 完全可堪日用. </p>
+<p class="exif-para"><img src="/2025-09/StepIntoUWA1/XSlimOnRD1.avif" alt="裝著在R-D1上的樣子"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>20</sub>s<br>ISO 125<br>40 mm</small></p>
+<p>這枚鏡在原廠狀態下還有一個缺陷, 就是鏡頭蓋 ⸺ 原裝的鏡頭蓋是一枚硬幣般螺紋旋入式的銅錠, 質感確實是很好, 但旋入式設計令使用非常不便, 我使用的頭兩個月就不知道掉了多少次, 好在最後沒有滾進下水道丟失⋯⋯ 後來官方大概是聽到了使用者們的抱怨, 推出了超薄UV附件補救, 很大程度上替代了這枚鏡頭蓋, 我就把鏡頭蓋收進了<a href="https://sola-she.booth.pm/items/4704013">專門存放不常用配件的小盒子</a>裡. </p>
+<p>俗話說最好的相機就是你手上的相機, 星耀28&#x2F;2.8提供了與我手頭其他鏡頭截然不同的體驗, 並讓那些本來體型就不大的微單 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(除了α7C系列之外, 還有Sigma BF與Panasonic S9)</span> 以完全可以使用的狀態被裝進口袋 ⸺ Voigtländer 40&#x2F;2.8需要縮起鏡頭才能裝進口袋所以不算完全可以使用的狀態 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(當然牛仔褲這樣緊身的還是不要考慮了⋯⋯)</span>, 極大減輕了攜帶相機的壓力, 也為我開啟了廣角世界之門, 可算近幾年來我最中意的國產鏡頭. </p>
+<h3 id="邁向更美貌"><a href="#邁向更美貌" class="headerlink" title="邁向更美貌"></a>邁向更美貌</h3><p class="exif-para"><img src="/2025-09/StepIntoUWA1/Logo.avif" alt="Ultron 28/1.9 on Hexar"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>500</sub>s<br>ISO 640<br>65 mm</small></p>
+<p>在<a href="https://novadng.studio/2024-10/TripToTokyo1/">東京Camera</a>看到這枚Voigtländer Ultron 28mm ƒ&#x2F;1.9 LTM之前, 我是萬萬不會想到自己有朝一日居然會購買第二枚28mm廣角鏡的. 然而, 你知道的, 我對長得好看的鏡頭向來沒有抵抗力⋯⋯ </p>
+<p class="exif-para"><img src="/2025-09/StepIntoUWA1/Drumstick.avif" alt="Drumstick!"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>125</sub>s<br>ISO 100<br>65 mm</small></p>
+<p>這枚鏡外觀和操控上最大的特色就是附帶了一根雞腿 ⸺ 可拆卸的對焦撥杆. 很多徠卡鏡頭都有輔助對焦指柄, 但指柄更適合精細調焦使用, 對於28mm和潛在的更重視街拍的需求而言, 撥杆在速度上要強得多 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(而且平時沒事撫摸一下也是極好的)</span>. 這根雞腿被設計為可以拆式, 表示我也可以按照自己的喜好去安裝其他帶有3mm螺紋的杆子 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(我這根搞不好就是東京Camera換的並非原裝⋯⋯)</span>, 我看到有人文攝影家會使用很長的直杆子, 應該是為了極致的zone focus速度進行的改造吧. 不過得小心放在包裡雞腿脫落. 我將本鏡從日本帶回時就掉在包裡了, 還好後來找到, 於是我就用了一點點loctite來一勞永逸. </p>
+<p class="exif-para"><img src="/2025-09/StepIntoUWA1/Hood.avif" alt="Hammered texture"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>125</sub>s<br>ISO 640<br>65 mm</small></p>
+<p>外觀上的另一大特色就是錘紋遮光罩. 二十一世紀初確善能製造的很多鏡頭都附帶了錘紋遮光罩, 我手上的另一枚Voigtländer Macro APO-Lanthar 125mm ƒ&#x2F;2.5也附帶了方形的錘紋遮光罩, 先前介紹過的<a href="/2025-03/TheBigBois/#%E7%95%B0%E8%89%B2AF-D">尼康AF DC-Nikkor 135mm ƒ&#x2F;2D</a>機身也用了錘紋處理, 只不過錘紋的紋理與確善能的略有不同. 錘紋質感無論是視覺還是觸覺上都無與倫比, 極具特色, 很可惜在更現代的鏡頭上幾乎無法看到這樣的表面工藝了. 這枚遮光罩既不是用螺紋旋入, 也不是卡口裝著, 而是用螺絲夾緊固定, 裝卸上便利性介於卡口和旋入之間, 不過我基本上不拆所以不是很在意. </p>
+<p class="exif-duo-src"><img src="/2025-09/StepIntoUWA1/Cityriver.avif" alt="Cityriver _gallery &lt;"><small class="exif exif-gallery-left">f/2.8<br>1s<br>ISO 400<br>25 mm</small></p>
+<p class="exif-duo-src"><img src="/Frames/Events/Tokyo2024/rainystreet.avif" alt="Tachiaigawa After Rain _gallery &gt;"><small class="exif exif-gallery-right">f/2.8<br><sup>1</sup><sub>25</sub>s<br>ISO 100<br>25 mm</small></p><div class="exif-duo exif-duo--gallery"><small class="exif-duo__l">f/2.8<br>1s<br>ISO 400<br>25 mm</small><small class="exif-duo__r">f/2.8<br><sup>1</sup><sub>25</sub>s<br>ISO 100<br>25 mm</small></div>
+<p class="exif-para"><img src="/2025-09/StepIntoUWA1/Overcross.avif" alt="Overcross"><small class="exif exif-right">f/2.8<br>4s<br>ISO 100<br>25 mm</small></p>
+<p>這枚鏡頭在成像上和星耀既相似又不同: 光圈全開時和星耀相似, 因為場曲非常嚴重造成畫面中心銳利邊緣混沌, 但收光圈到ƒ&#x2F;8時, 全畫面都處於景深內, 邊緣也變得可用了. 如果你也在用低畫素機或者膠片, 那麼收至ƒ&#x2F;11時哪怕是最邊角也已經相當不錯. 作為25年前設計的鏡頭, 它的鍍膜技術並不比23年才上市的星耀差, 甚至在夜晚街道上能拍出比星耀乾淨得多的畫面. </p>
+<p class="exif-para"><img src="/Frames/Events/Tokyo2024/nightscape.avif" alt="Cityriver Skytree"><small class="exif exif-right">f/2.8<br>1s<br>ISO 400<br>25 mm</small></p>
+<center>ƒ/4樣片. 可以很明顯看出畫面邊緣由於場曲和彗差造成的像質衰減</center><br/>
+
+<p>若是要論像質, 這枚鏡會被更新的Voigtländer Ultron 28mm ƒ&#x2F;2 Mk Ⅱ打得找不著北, 而ƒ&#x2F;2 Mk Ⅱ甚至只有不到ƒ&#x2F;1.9一半的長度. 但是, 新ƒ&#x2F;2的設計和畫質雖然都很好, 卻都沒那麼有特色 ⸺ 設計上, 近幾年確善能推出的Ultron鏡都採用了家族化的設計語言, 一眼看去很難判斷出眼前的鏡是28mm, 35mm還是50mm; 遮光罩也變成很普通的和徠卡一樣的款式, 雖然對旁軸取景器的遮擋有所減少, 但毫無個性可言了 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(而且還得單獨購買! 太黑心啦!)</span>. </p>
+<p class="exif-para" data-xpan><img src="/2025-09/StepIntoUWA1/Crossroad.avif" alt="Crossroad"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>13</sub>s<br>ISO 250<br>25 mm</small></p>
+<p class="exif-para" data-xpan><img src="/2025-09/StepIntoUWA1/Tachiaigawa.avif" alt="Tachiaigawa"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>13</sub>s<br>ISO 360<br>25 mm</small></p>
+<center>現代福倫達極具特色的十片直邊光圈葉片, 略微收光圈 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(樣圖為ƒ/2.8)</span> 即可獲得非常漂亮的星芒</center><br/>
+
+<p>即便這枚28&#x2F;1.9如此美好,  攜帶單機單鏡出門若需要選擇廣角鏡, 我總會更優先考慮薄若無物的星耀28&#x2F;2.8. 話雖如此, 一年99% 時間裡我的掛機鏡仍舊是Voigtländer 40&#x2F;2.8… 突破舒適圈, 果然不是那麼簡單的事情啊. </p>
+<hr>
+<p>由於寫著寫著突然發現本作總長度恐怕要突破六千字大關, 為便於閱讀我將拆分為三篇成為一個系列, 本篇為開端的啟蒙篇.</p>
+]]></content>
+      <tags>
+        <tag>gadget</tag>
+        <tag>photography</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Photography is FUN ⸺ 邁向超廣角 (試煉篇)</title>
+    <url>/2025-09/StepIntoUWA2/</url>
+    <content><![CDATA[<blockquote>
+<p>由於寫著寫著突然發現本篇長度恐怕要突破六千字大關, 為便於閱讀我將拆分為三篇, 本篇為承上啟下的試煉篇, 前續<a href="/2025-09/StepIntoUWA1">啟蒙篇</a>後接<a href="/2025-09/StepIntoUWA3">終局篇</a>.</p>
+</blockquote>
+<h3 id="28-→-24-→-21"><a href="#28-→-24-→-21" class="headerlink" title="28 → 24 → 21"></a>28 → 24 → 21</h3><p>自從用星耀28&#x2F;2.8開啟了超廣角的大門, 我就開始逐漸接受了超廣角這個設定 ⸺ 在這個狀態下我並不需要糾結於自己不擅長作減法的弱點, 儘量收入更多元素反而成為了手段, 由此造成混沌成為了目的. 自然而然地, 我又購入了<a href="/2024-03/EvenMoreNikkorVintageLens/#%E6%B5%AE%E5%8B%95%E9%8F%A1%E7%B5%84%E5%A4%A7%E5%89%8D%E8%BC%A9">Nikkor-N･C Auto 1:2.8 f&#x3D;24mm</a>與<a href="/2025-03/OMthePetit/">Olympus H.Zuiko Auto-W 24mm ƒ&#x2F;2.8</a>並使用了很長時間. 然而當下很多手機上都已經配備24mm等效的鏡頭作為主攝像頭, 作為特化鏡頭, 28mm與24mm在廣角的衝擊力上已經無法與手機拉開差距. 自然而然我開始把目光投向21mm段. 一番研究後, 秉承著優先選擇小鏡頭的原則, 我看上了福倫達這枚<strong>Color-Skopar 21mm ƒ&#x2F;4 P</strong>. </p>
+<p><img src="https://novadng.studio/2025-03/TheBigBois/21mm.avif" alt="21mm comparison"></p>
+<center>裝著20/3.5的FM3ᴀ與裝著21/4的Hexar RF. 旁軸相機上基本找不到帶21mm線框的, 只能靠外接取景器了</center><br/>
+
+<p>雖然在介紹尼康<a href="/2025-03/TheBigBois/#21%E7%9A%84%E4%BB%A3%E5%83%B9">20&#x2F;3.5</a>的時候提過一嘴, 不過這段時間我對21&#x2F;4P的印象有所改觀. 先前對21&#x2F;4P有場曲 &amp; 銳度糟糕的印象, 蓋因絕大多數時間都是接在索尼α7C上使用, 索尼CMOS的濾鏡組厚度太大導致了場曲加劇, 邊緣像質急劇跌落. 在尼康Zƒ上使用時, 哪怕是全開光圈邊緣像質也算可用, 收到ƒ&#x2F;8後甚至邊角也細節豐富, 可堪風光大任了. </p>
+<p><a data-flickr-embed="true" href="https://www.flickr.com/photos/geoffreyr/53192350259/in/album-721777/20311137131/" title="DSC07401Voigtländer Color-Skopar 21mm ƒ-4 P"><img src="https://live.staticflickr.com/65535/53192350259_f560550072_b.jpg" alt="DSC07401Voigtländer Color-Skopar 21mm ƒ-4 P"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script></p>
+<center> 在索尼相機上即使收縮光圈至ƒ/8也相當糟糕的邊角使其難擔風光攝影大任</center><br/>
+
+<p class="exif-para"><img src="/2025-09/StepIntoUWA2/Fishing.avif" alt="Fishing"><small class="exif exif-right">f/4<br><sup>1</sup><sub>4000</sub>s<br>ISO 100<br>21 mm</small></p>
+<center>在尼康Zƒ上邊角像質就好了很多, 這是ƒ/4時的樣子</center><br/>
+
+<p>當在Hexar RF上使用時, 雖需要配合外接觀景器來使用略嫌不便, 像質卻完全可以接受, 超廣角帶來的寬大景深也讓普通拍攝相當輕鬆, 使用體驗很好 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(順帶一提, 這枚外接觀景器來自<a href="https://cn.ttartisan.com/?viewfinder-12/231.html">TTArtisan</a>, 做工紮實, 像質也算通透, 價格還挺便宜, 可惜當下已經下架了⋯⋯)</span>. 於是這枚鏡頭終於從冷宮中重見天日, 令我有些慶幸當時沒有直接選擇把它賣掉. </p>
+<p class="exif-para"><img src="/2025-09/StepIntoUWA2/21PonZf.avif" alt="21/4P on Zƒ"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>30</sub>s<br>ISO 250<br>18.3 mm</small></p>
+<p>它的身形雖不及星耀28&#x2F;2.8那般小巧, 但也已經足夠玲瓏, 我曾試過將Hexar RF + 21&#x2F;4P作為平時放在包裡攜帶的相機, 改變了心態後使用廣角鏡於我也不再有壓力, 很多日常隨處可見的場景用它拍攝時都會因為視角改變而帶上一絲魄力. 可惜它雖成功從冷宮脫身, 我卻已經開始往更廣的視角窺探⋯⋯ </p>
+<h3 id="變寬超廣也算超廣-代餐寬幅也算XPan"><a href="#變寬超廣也算超廣-代餐寬幅也算XPan" class="headerlink" title="變寬超廣也算超廣, 代餐寬幅也算XPan"></a>變寬超廣也算超廣, 代餐寬幅也算XPan</h3><p>在往更廣的焦距探索前, 一家國產光學廠商<strong>思銳</strong>推出了Z卡口的變寬鏡頭先轉移了我的注意. 印象裡思銳一直是一家周邊廠, 但19~20年左右突然在變寬電影鏡頭領域發力, 憑藉平價變寬電影鏡頭進入更多人視野. 我雖對電影拍攝沒興趣, 但當思銳於2023年公佈 ｢土星｣ 系列全畫幅1.6×變寬鏡頭, 很多人意識到在3:2的全幅相機上了1.6×鏡頭拍攝, 還原後的照片比例就很接近<a href="https://www.hasselblad.com/about/history/xpan/">XPan</a>畫幅 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(<code>5.76:2.4</code> 對XPan的 <code>6.5:2.4</code> )</span>. 這讓早對XPan垂涎已久的我興味盎然: 能夠以一枚鏡實現超廣角 + XPan, 天下竟有這等好事? </p>
+<p class="exif-para"><img src="/2025-09/StepIntoUWA2/SiruiOnZf.avif" alt="Sirui 35mm on Zƒ"><small class="exif exif-right">f/1.6<br><sup>1</sup><sub>122</sub>s<br>ISO 50<br>5.1 mm</small></p>
+<p>我購入的這枚鏡是 ｢土星｣ 系列中最廣的<strong>Sirui Saturn 35mm T&#x2F;2.9 1.6x Anamorphic</strong>, 拉伸完後等效約22mm. 如宣傳所說, 這枚鏡的確相當輕巧, 但手感並不廉價, 做工紮實, 設計上唯一的美中不足是因為Z口直徑過大導致鏡頭尾部有個突兀的擴張. </p>
+<p class="exif-para" data-xpan><img src="/2025-09/StepIntoUWA2/Airport.avif" alt="Airport"><small class="exif exif-right">f/4<br><sup>1</sup><sub>30</sub>s<br>ISO 100<br>35 mm</small></p>
+<p>然而上手使用便發現, 作為無觸點純手動鏡, 在Zƒ上對焦必須依賴畫面放大與峰值, 拍攝時確定焦點多少還是有些不便, 面對取景器中被擠壓的畫面構圖也更加燒腦 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(目前似乎只有松下的相機提供了機內還原畫面比例的功能, 要麼就是專門的電影機)</span>, 這使得實際的拍攝體驗與XPan <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(旁軸測距黃斑聯動對焦, 取景器中可直接觀察寬幅畫面)</span> 可說天差地別. 此外, 它的畸變也相當狂放, 因變寬鏡頭特性在不同軸向上形態各異, 後期校正難如登天, 我只能儘量避免拍攝縱向垂直線條很多的場景來揚長避短⋯⋯</p>
+<p class="exif-para"><img src="/2025-09/StepIntoUWA2/21mmPos1.avif" alt="21mm"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>2000</sub>s<br>ISO 100<br>21 mm</small></p>
+<p class="exif-para"><img src="/2025-09/StepIntoUWA2/21mmPos1Crop.avif" alt="21mm Cropped to XPan"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>2000</sub>s<br>ISO 100<br>21 mm</small></p>
+<p class="exif-para"><img src="/2025-09/StepIntoUWA2/35mmPos1.avif" alt="35mm Desqueezed"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>2000</sub>s<br>ISO 100<br>35 mm</small></p>
+<center>從上到下分別是福倫達21/4, 21/4裁切至XPan比例, 思銳35mm拉伸還原. 下同</center><br/>
+
+<p>由於變寬鏡頭實際上只做了一個軸向的壓縮, 所以在沒被壓縮的那一邊依然保留著35mm的透視, 只有長邊會被拉伸出相當於22mm的廣角. 這意味著還原後的照片基本等於拿22mm鏡頭進行XPan裁切. 但是, 我用21&#x2F;4拍攝的照片有更大的裁切空間, 35&#x2F;2.9卻沒有, 那麼 ⸺ 為什麼我不在拍攝時就用21&#x2F;4呢? T&#x2F;2.9比起ƒ&#x2F;4只有一檔的通光量&#x2F;景深差距而已呢. 更何況由於畸變難以校正, 使用場景便受到更大限制. 雖說拉伸之後效果確實挺像是那麼一回事的, 而且順便還可以享受到一些變寬鏡頭的特性 ⸺ 比如縱向拉長的焦外光斑和強光源出現時畫面上的橫向耀斑 ⸺ 但要處理變寬照片實在太麻煩了, 蓋因Lightroom不能直接拉伸照片, 每張圖片我都得用其他工具拉寬後再倒回Lightroom處理, 讓分享門檻一下高了很多. </p>
+<p class="exif-para"><img src="/2025-09/StepIntoUWA2/21mmPos2.avif" alt="21mm"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>1000</sub>s<br>ISO 100<br>21 mm</small></p>
+<p class="exif-para"><img src="/2025-09/StepIntoUWA2/21mmPos2Crop.avif" alt="21mm Cropped to XPan"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>1000</sub>s<br>ISO 100<br>21 mm</small></p>
+<p class="exif-para"><img src="/2025-09/StepIntoUWA2/35mmPos2.avif" alt="35mm Desqueezed"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>2000</sub>s<br>ISO 100<br>35 mm</small></p>
+<p>透過這些例圖, 也很容易能看出這枚鏡的色溫與福倫達21&#x2F;4差別巨大. 電影鏡頭一般都是和同系列鏡頭一起使用, 所以只要土星系列的鏡頭都保持這樣的色溫對於它的目標受眾就不是問題; 而對於拍攝靜態照片的用家而言, 反正拍了之後無論如何都要後期拉伸, 順手調整一下色溫也並不會增加麻煩程度. 另外, 雖然是完全相同機位拍攝, 但21&#x2F;4的照片裁切時我選擇保留塔的完整度而捨棄前景地面, 當然我也可以選擇保留更多地面來營造廣闊空間感, 若使用35&#x2F;2.9就無法這麼做. </p>
+<p class="exif-para"><img src="/2025-09/StepIntoUWA2/21mmPos3.avif" alt="21mm"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>500</sub>s<br>ISO 100<br>21 mm</small></p>
+<p class="exif-para"><img src="/2025-09/StepIntoUWA2/21mmPos3Crop.avif" alt="21mm Cropped to XPan"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>500</sub>s<br>ISO 100<br>21 mm</small></p>
+<p class="exif-para"><img src="/2025-09/StepIntoUWA2/35mmPos3.avif" alt="35mm Desqueezed"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>500</sub>s<br>ISO 100<br>35 mm</small></p>
+<p>這枚鏡頭雖然很輕, 但長度和我的長焦鏡頭差不多, 攜帶起來還是略佔地方, 所以我很少帶它出門, 沒有用它拍攝很多照片. 雖然我是抱著想要填補對XPan的渴望購入此鏡, 但使用後反而使我對XPan的渴望更加強烈, 可以說南轅北轍. 話雖如此, 變寬鏡頭的確有其獨特的魅力, 我還是打算留下它並在適當的場合讓它出場, 繼續體驗變寬攝影的樂趣 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(與痛苦)</span>. </p>
 ]]></content>
       <tags>
         <tag>gadget</tag>
@@ -1624,6 +1624,67 @@
       </tags>
   </entry>
   <entry>
+    <title>日本遊記2026 Part Ⅲ (征途篇)</title>
+    <url>/2026-11/TripToJapan2026SepPart3/</url>
+    <content><![CDATA[<h3 id="Day-6-九月二十五日-大洗-太平洋"><a href="#Day-6-九月二十五日-大洗-太平洋" class="headerlink" title="Day 6. 九月二十五日, 大洗 - 太平洋"></a>Day 6. 九月二十五日, 大洗 - 太平洋</h3><p>終於, 我踏上了前往北見的征程⋯⋯ 之所以用這麼誇張的詞彙, 是因為我沒有選擇輕鬆的途徑 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(從羽田坐飛機直達)</span>, 而選擇去大洗搭<a href="https://www.sunflower.co.jp/">渡輪</a>. 大洗開往北海道每天兩班, 分別是傍晚7:45開船,次日中午1:30到達和凌晨1:45開船,當天晚上7:45到達. 我不打算在苫小牧停留所以選擇了傍晚開船的班次, 如果以後有機會自駕遊的話或許深夜出航會是更好的選擇吧. </p>
+<p><a href="https://girls-und-panzer.jp/">少女與戰車</a>也是陪伴了我十餘年的作品, ｢少戰痛城｣ 大洗自然對我很有吸引力 ⸺ 話雖如此, 在大洗停留的時間只有一下午, 沒法仔細逛. 所幸天公作美, 陰雲終於散去, 我得以盡情欣賞沿途的風光. </p>
+<p><a href="https://www.anitabi.cn/map?c=140.5802%2C36.3116&z=15.4&bids=40310%2C72266%2C208825"><img src="/2026-11/TripToJapan2026SepPart3/oaraimap.avif" alt="大洗地圖" class="noshadow"></a></p>
+<center>密密麻麻的取景點</center><br/>
+
+<p>按照預定計劃, 我從上野搭<a href="https://www.jreast.co.jp/train/express/hitachi_tokiwa.html">常磐特急</a>ひたち7號到水戶, 轉鹿島臨海線到大洗. 鹿島臨海線是很古老的柴油客車, 搭乘體驗和東京都內電車截然不同, 連購票都是<a href="https://maas-portal.com/hitachinokunikiko">獨立的系統</a>, 還好我提前查資料買好了票, 沒遇到麻煩, 在日上三竿時到達大洗. 一進站就能看到站內各種少戰人物等身立牌和巨大海報, 從大洗站一出門則是看到一個巨大的漁夫與鮪魚雕塑, 漁夫的神情栩栩如生, 昭示著大洗漁業之繁盛, 但大洗車站卻門可羅雀, 從車站一路走到碼頭幾乎都沒看到其他人. </p>
+<p class="exif-para" data-xpan><img src="/2026-11/TripToJapan2026SepPart3/OaraiStation.avif" alt="Fisherman"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>1250</sub>s<br>ISO 100<br>40 mm</small></p>
+<p>把行李箱寄放在碼頭後, 我登上<a href="http://www.oarai-mt.jp/">大洗海洋塔</a>. 海洋塔只有15層, 55m高, 但姑且算是大洗町制高點了. 頂層的展望台空無一人, 爽爽包場. 比起東京, 俯瞰大洗確實有些平平無奇, 之後要搭乘的渡輪也尚未入港, 我坐在向陽面的長椅上曬了一會兒太陽, 就乘電梯來到樓下的少戰咖啡館. </p>
+<p class="exif-para"><img src="/2026-11/TripToJapan2026SepPart3/NikonBinoculars.avif" alt="Nikon Binoculars"><small class="exif exif-right">f/2<br><sup>1</sup><sub>2500</sub>s<br>ISO 100<br>40 mm</small></p>
+<center>尼康望遠鏡</center><br/>
+
+<p class="exif-para"><img src="/2026-11/TripToJapan2026SepPart3/OaraiTerminal.avif" alt="Terminal Overview"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>1250</sub>s<br>ISO 100<br>40 mm</small></p>
+<p>咖啡館正如其名完全裝修成了少戰風格, 吧檯旁邊還有一根長炮管從牆中伸出; 但提供的飲食不太能引起我的興趣, 還是海鮮市場的餐飲區比較適合覓食. </p>
+<p class="exif-para"><img src="/2026-11/TripToJapan2026SepPart3/Cafe.avif" alt="Cafe"><small class="exif exif-right">f/2<br><sup>1</sup><sub>640</sub>s<br>ISO 100<br>40 mm</small></p>
+<p class="exif-para"><img src="/2026-11/TripToJapan2026SepPart3/OaraiSt.avif" alt="Oarai Street"><small class="exif exif-right">f/4<br><sup>1</sup><sub>1000</sub>s<br>ISO 100<br>90 mm</small></p>
+<p>在海鮮市場旁的<a href="https://kajima-shokudou.com/">一家食堂</a>吃了一堆價格便宜得有些令人難以置信的海鮮料理填飽肚子之後, 我沿著海岸往<a href="https://www.oarai-isosakijinja.net/">磯前神社</a>方向散步. 沿途還有一座很小的燈塔, 但幾乎沒幾個遊客. 天氣非常宜人, 海風涼爽, 令散步的消食效果事半功倍. </p>
+<p class="exif-para" data-xpan><img src="/Frames/Events/Japan2026Sep/OaraiLightpost.avif" alt="Lightpost"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>1250</sub>s<br>ISO 100<br>40 mm</small></p>
+<p class="exif-para" data-xpan><img src="/2026-11/TripToJapan2026SepPart3/KamiisoTorii.avif" alt="Torii"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>800</sub>s<br>ISO 100<br>40 mm</small></p>
+<p>距離神社很遠就能望見礁石上的鳥居, 以及三兩成群的遊客. 鳥居其實不大, 但白色的石材與棕黃的礁岩 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(即傳說中神明降臨的 ｢神磯｣)</span> 和湛藍的海面反差強烈, 依然非常醒目. 磯前神社的最大賣點就是它了. 雖然沒能欣賞鳥居日出, 而且今天風和日麗, 也沒法看到宣傳照裡驚濤駭浪中鳥居這種刺激的場面, 但望著海浪中矗立的鳥居令人心情平靜. </p>
+<p class="exif-para"><img src="/2026-11/TripToJapan2026SepPart3/Torii.avif" alt="Stairs"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>5000</sub>s<br>ISO 100<br>21 mm</small></p>
+<p>眺望了一陣神磯鳥居後我轉身登上台階拜訪神社. 一方面我想幫<a href="https://x.com/_paridae_">米米老師</a>蒐集<a href="https://www.oarai-isosakijinja.net/syuin/">御朱印</a>, 一方面也想為香音老師創作順利祈願. 蒐集御朱印很簡單, 交錢和本子, 稍等片刻就能領取了 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(不過本子最好是專用的御朱印帳, 我本以為米米老師的本子也是可以攤平的線裝本應該沒問題, 但交上去的時候還是被巫女提醒了)</span>; 祈願的話, 為了儀式感我走了全套流程: 先在手水舍按照左手 - 右手 - 漱口 - 左手的順序洗淨汙穢, 然後前往拝殿, 將5円硬幣 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(諧音 ｢ご縁｣)</span> 丟入賽錢箱後行<a href="https://ja.wikipedia.org/wiki/%E4%BA%8C%E7%A4%BC%E4%BA%8C%E6%8B%8D%E6%89%8B%E4%B8%80%E7%A4%BC">二礼二拍手一礼</a>. </p>
+<center class="hr">🙛 🙙</center>
+
+<p class="exif-para" data-xpan><img src="/2026-11/TripToJapan2026SepPart3/Boarding.avif" alt="Boarding"><small class="exif exif-right">f/4<br><sup>1</sup><sub>640</sub>s<br>ISO 100<br>40 mm</small></p>
+<center>把渡輪想象成學園艦 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(航母)</span>, 車輛想象成坦克的話, 這就是個少戰場景完美復原</center><br/>
+
+<p>參拜完神社, 我就散步回碼頭準備登船. 大型車輛裝載作業大概已經開始了一段時間, 原先港口停車場的掛車消失了一半多, 剩下的幾輛從船尾的巨大坡道進入船艙; 小客車與摩托車則從船首的小通道魚貫而入. 觀看了一會夕陽下的機動車裝載後, 散客也開始登船. </p>
+<p>我不是很想住大通鋪 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(最便宜一檔)</span> 又不是很確定能否適應膠囊床 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(次便宜)</span>, 所以選擇了最小的無窗單間. 和很多酒店一樣這其實是個雙人間, 但可以想像如果真的住了兩個人的話會有多麼擁擠. 還好單間至少有獨立浴室, 就憑這點已經好過膠囊床太多⋯⋯ 這段時間渡輪還有吉伊卡哇聯動, 能在船內瞥見不少相關裝飾, 但我對這個作品毫無興趣, 所以也說不出什麼門道.</p>
+<p class="exif-para"><img src="/2026-11/TripToJapan2026SepPart3/Room.avif" alt="Room"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>20</sub>s<br>ISO 100<br>21 mm</small></p>
+<p>不過除了睡眠之外大部分時間應該也沒人會待在房間 ⸺ 登船之後不久就到了晚餐時間, 船上餐廳提供了自助餐, 但我因為中午吃得太多了只能象徵性地取用了一丁點菜餚作為晚餐. 結束用餐後我就來到甲板上散步. </p>
+<p class="exif-para" data-xpan><img src="/2026-11/TripToJapan2026SepPart3/OaraiFullMoon.avif" alt="Sea Gate"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>8</sub>s<br>ISO 800<br>21 mm</small></p>
+<p>到了七點半左右渡輪開始鳴笛, 比日程上寫的略微提前一些出港. 明月高懸, 在大洗這樣光汙染比東京輕多了的地方看起來更是無比明亮. </p>
+<p class="exif-para" data-xpan><img src="/2026-11/TripToJapan2026SepPart3/AftDeck.avif" alt="Aftdeck"><small class="exif exif-right">f/4<br><sup>1</sup><sub>15</sub>s<br>ISO 100<br>21 mm</small></p>
+<p class="exif-para"><img src="/2026-11/TripToJapan2026SepPart3/Chikawa.avif" alt="Chikawa"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>8</sub>s<br>ISO 100<br>21 mm</small></p>
+<p>等到岸邊的燈光也逐漸消失後, 我回到了船艙內. 當然, 睡覺還為時尚早, 我帶上換洗衣物來到大浴場 ⸺ 不愧是日本人, 在這麼小的渡輪上都要塞下一個基本可以算全功能的大浴場 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(唯一缺失的是冰池)</span>. 在船上泡澡體驗平平無奇, 雖然浴場有窗戶但蒸汽繚繞難以看清窗外, 夜空與海基本也是一片漆黑. 但在船上蒸桑拿就挺有趣了, 桑拿房的高溫似乎會放大船的搖晃與引擎的震動, 我雖然不暈船但感覺十分新奇. </p>
+<p>泡完澡我就回房間鑽進被窩, 訂好鬧鐘為明天早起觀賞海上日出做準備. 不過躺在床上準備入睡的時候才發現房間的隔音不太好, 引擎的震動和噪音其實比想像中明顯, 雖然船的搖晃很助眠但還是花了好一陣功夫才睡著. </p>
+<h3 id="Day-7-九月二十六日-苫小牧-札幌-北見"><a href="#Day-7-九月二十六日-苫小牧-札幌-北見" class="headerlink" title="Day 7. 九月二十六日, 苫小牧 - 札幌 - 北見"></a>Day 7. 九月二十六日, 苫小牧 - 札幌 - 北見</h3><p>凌晨四點半準時起床來到甲板. 外面不知道具體幾度, 總之冷得要死, 即便我已經提前準備好了長袖外套, 還是被低溫和海風吹得頭痛. 更糟心的是雲層甚厚, 沒有日出能看. 雲層雖然流動得很快, 但並沒有讓太陽露面的意思, 等到陽光已經照亮天空都不散去, 我只能悻悻在甲板上繞了一圈回到船艙內. 好冷. </p>
+<div style="display: flex; gap: 1.33rem; justify-content: space-between; align-content: flex-start; width: 100vw; translate: -50% 0; position: relative; left: 50%;" class="exif-pair"><div style="flex: 1"><img src="BeforeDawn.avif" alt="Before Dawn" style="width: 100%; height: auto; display: block;" /><small class="exif exif-pair-left">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>21 mm</small></div><div style="flex: 1;"><img src="DeckBeforeDawn.avif" alt="Deck Before Dawn" style="width: 100%; height: auto; display: block;" /><small class="exif exif-pair-right">f/2.8<br><sup>1</sup><sub>30</sub>s<br>ISO 100<br>21 mm</small></div></div><div class="exif-duo exif-duo--pair"><small class="exif-duo__l">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>21 mm</small><small class="exif-duo__r">f/2.8<br><sup>1</sup><sub>30</sub>s<br>ISO 100<br>21 mm</small></div><br />
+
+<p>吃過早餐之後我回到房間睡回籠覺, 一覺睡到將近正午艙內廣播通知即將靠岸才醒. </p>
+<p><img src="/Frames/Events/Japan2026Sep/TomakomaiPort.avif" alt="Tomakomai Port"></p>
+<p class="exif-para" data-xpan><img src="/2026-11/TripToJapan2026SepPart3/TomakomaiPort.avif" alt="Tomakomai Port"><small class="exif exif-right">f/4<br><sup>1</sup><sub>4000</sub>s<br>ISO 100<br>21 mm</small></p>
+<center><a href="https://www.ojipaper.co.jp/">王子製紙</a>標誌性煙囪, 以及遠方的樽前山</center><br/>
+
+<p>苫小牧天氣十分晴朗, 令人懊惱. 這次旅行並沒有在苫小牧停留的計劃, 所以船一靠岸我就和大部分乘客一樣直奔巴士站, 搭上碼頭開往札幌的快速接駁巴士. 北海道的街景與大洗和東京都截然不同: 北海道秋意已濃, 行道樹是紅黃綠交織的狀態 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(這裡行道樹也比東京多)</span>; 苫小牧的民房看起來比大洗稀疏些, 屋頂比起瓦片似乎鐵皮更多? 建築看著現代但卻破舊, 昭示著曾經的輝煌和如今的衰退. </p>
+<p>在巴士發車兩小時後, 我已身處札幌. </p>
+<center class="hr">🙛 🙙</center>
+
+<p class="exif-para"><img src="/2026-11/TripToJapan2026SepPart3/SapporoCityview.avif" alt="Sapporo Cityview"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>250</sub>s<br>ISO 100<br>21 mm</small></p>
+<p>雖然對札幌也很感興趣, 但我在札幌只能停留一個半小時左右, 甚至不敢離開車站太遠. 好在巴士站邊上就是<a href="https://www.jr-tower.com/t38/">JR塔樓展望台</a>, 我得以不需要擔心錯過接下來的行程登高望遠, 至於更細緻的遊覽就等以後有機會再來吧. 塔樓底部就是JR札幌站和商場, 相當繁華; 展望台位於38層, 遊客寥寥無幾. 展望台本身是非常現代的建築, 沒什麼裝飾, 風格接近Tokyo City View, 但供人休息的長椅不少. 它的洗手間甚至都修在窗邊, 不知道有多少遊客會享受在如廁時俯瞰札幌市景的體驗⋯⋯</p>
+<p class="exif-para" data-xpan><img src="/2026-11/TripToJapan2026SepPart3/SapporoSkyline.avif" alt="Sapporo Skyline"><small class="exif exif-right">f/4<br><sup>1</sup><sub>250</sub>s<br>ISO 100<br>90 mm</small></p>
+<p>往西北方能望見石狩灣以及沿岸的風力發電機, 而其他方向的風景彷彿是縮小版的東京. 夕陽餘暉十分美麗, 但前往北見的巴士5:20就會發車, 我沒有機會欣賞落日的全程和夜景, 戀戀不捨地離開. </p>
+<p>從札幌到北見直達的巴士全程五個小時左右. 發車之後不久夜色就徹底籠罩周圍, 窗外幾乎一片漆黑, 除了依舊明亮的十六夜的圓月之外只能依稀看到模糊的樹影. 百無聊賴下我陷入時斷時續的淺眠, 等到車內廣播通知已經到達西七號線才醒來. 終於到北見了. </p>
+]]></content>
+      <tags>
+        <tag>travel</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>日本遊記2026 Part Ⅳ (道東篇)</title>
     <url>/2026-11/TripToJapan2026SepPart4/</url>
     <content><![CDATA[<h3 id="Day-7-cont-九月二十六日-北見"><a href="#Day-7-cont-九月二十六日-北見" class="headerlink" title="Day 7 (cont). 九月二十六日, 北見"></a>Day 7 (cont). 九月二十六日, 北見</h3><p>北見. 兩年多來我無數次在地圖上凝視的小城. </p>
@@ -1704,67 +1765,6 @@
 <p>本想在珊瑚草海洋中多沉浸一會兒, 然而雨又開始忽大忽小地落下, 我只能動身前往火車站. </p>
 <p class="exif-para"><img src="/2026-11/TripToJapan2026SepPart4/TrainSta.avif" alt="Train Station"><small class="exif exif-right">f/4<br>0.5s<br>ISO 100<br>21 mm</small></p>
 <p>豆知識: 網走通往北見的道路就是那些在網走監獄作為消耗品的囚犯們最早開通的一條. 網走車站的站名牌不像大多數車站那樣橫寫, 而是縱書, 據說是希望從網走監獄出獄於此處搭車返鄉的人不再 ｢走上歪路｣ <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(横道にそれない)</span><sup><a href="https://www.pahoo.org/athome/album/2017/album20170218-11.html" title="網走駅の駅名看板が縦書きである理由">4</a></sup>. 我坐上回北見的電車, 並在車上默默祈禱明天別再下雨 ⸺ 理所當然地, 電車沒有走上歪路. </p>
-]]></content>
-      <tags>
-        <tag>travel</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>日本遊記2026 Part Ⅲ (征途篇)</title>
-    <url>/2026-11/TripToJapan2026SepPart3/</url>
-    <content><![CDATA[<h3 id="Day-6-九月二十五日-大洗-太平洋"><a href="#Day-6-九月二十五日-大洗-太平洋" class="headerlink" title="Day 6. 九月二十五日, 大洗 - 太平洋"></a>Day 6. 九月二十五日, 大洗 - 太平洋</h3><p>終於, 我踏上了前往北見的征程⋯⋯ 之所以用這麼誇張的詞彙, 是因為我沒有選擇輕鬆的途徑 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(從羽田坐飛機直達)</span>, 而選擇去大洗搭<a href="https://www.sunflower.co.jp/">渡輪</a>. 大洗開往北海道每天兩班, 分別是傍晚7:45開船,次日中午1:30到達和凌晨1:45開船,當天晚上7:45到達. 我不打算在苫小牧停留所以選擇了傍晚開船的班次, 如果以後有機會自駕遊的話或許深夜出航會是更好的選擇吧. </p>
-<p><a href="https://girls-und-panzer.jp/">少女與戰車</a>也是陪伴了我十餘年的作品, ｢少戰痛城｣ 大洗自然對我很有吸引力 ⸺ 話雖如此, 在大洗停留的時間只有一下午, 沒法仔細逛. 所幸天公作美, 陰雲終於散去, 我得以盡情欣賞沿途的風光. </p>
-<p><a href="https://www.anitabi.cn/map?c=140.5802%2C36.3116&z=15.4&bids=40310%2C72266%2C208825"><img src="/2026-11/TripToJapan2026SepPart3/oaraimap.avif" alt="大洗地圖" class="noshadow"></a></p>
-<center>密密麻麻的取景點</center><br/>
-
-<p>按照預定計劃, 我從上野搭<a href="https://www.jreast.co.jp/train/express/hitachi_tokiwa.html">常磐特急</a>ひたち7號到水戶, 轉鹿島臨海線到大洗. 鹿島臨海線是很古老的柴油客車, 搭乘體驗和東京都內電車截然不同, 連購票都是<a href="https://maas-portal.com/hitachinokunikiko">獨立的系統</a>, 還好我提前查資料買好了票, 沒遇到麻煩, 在日上三竿時到達大洗. 一進站就能看到站內各種少戰人物等身立牌和巨大海報, 從大洗站一出門則是看到一個巨大的漁夫與鮪魚雕塑, 漁夫的神情栩栩如生, 昭示著大洗漁業之繁盛, 但大洗車站卻門可羅雀, 從車站一路走到碼頭幾乎都沒看到其他人. </p>
-<p class="exif-para" data-xpan><img src="/2026-11/TripToJapan2026SepPart3/OaraiStation.avif" alt="Fisherman"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>1250</sub>s<br>ISO 100<br>40 mm</small></p>
-<p>把行李箱寄放在碼頭後, 我登上<a href="http://www.oarai-mt.jp/">大洗海洋塔</a>. 海洋塔只有15層, 55m高, 但姑且算是大洗町制高點了. 頂層的展望台空無一人, 爽爽包場. 比起東京, 俯瞰大洗確實有些平平無奇, 之後要搭乘的渡輪也尚未入港, 我坐在向陽面的長椅上曬了一會兒太陽, 就乘電梯來到樓下的少戰咖啡館. </p>
-<p class="exif-para"><img src="/2026-11/TripToJapan2026SepPart3/NikonBinoculars.avif" alt="Nikon Binoculars"><small class="exif exif-right">f/2<br><sup>1</sup><sub>2500</sub>s<br>ISO 100<br>40 mm</small></p>
-<center>尼康望遠鏡</center><br/>
-
-<p class="exif-para"><img src="/2026-11/TripToJapan2026SepPart3/OaraiTerminal.avif" alt="Terminal Overview"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>1250</sub>s<br>ISO 100<br>40 mm</small></p>
-<p>咖啡館正如其名完全裝修成了少戰風格, 吧檯旁邊還有一根長炮管從牆中伸出; 但提供的飲食不太能引起我的興趣, 還是海鮮市場的餐飲區比較適合覓食. </p>
-<p class="exif-para"><img src="/2026-11/TripToJapan2026SepPart3/Cafe.avif" alt="Cafe"><small class="exif exif-right">f/2<br><sup>1</sup><sub>640</sub>s<br>ISO 100<br>40 mm</small></p>
-<p class="exif-para"><img src="/2026-11/TripToJapan2026SepPart3/OaraiSt.avif" alt="Oarai Street"><small class="exif exif-right">f/4<br><sup>1</sup><sub>1000</sub>s<br>ISO 100<br>90 mm</small></p>
-<p>在海鮮市場旁的<a href="https://kajima-shokudou.com/">一家食堂</a>吃了一堆價格便宜得有些令人難以置信的海鮮料理填飽肚子之後, 我沿著海岸往<a href="https://www.oarai-isosakijinja.net/">磯前神社</a>方向散步. 沿途還有一座很小的燈塔, 但幾乎沒幾個遊客. 天氣非常宜人, 海風涼爽, 令散步的消食效果事半功倍. </p>
-<p class="exif-para" data-xpan><img src="/Frames/Events/Japan2026Sep/OaraiLightpost.avif" alt="Lightpost"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>1250</sub>s<br>ISO 100<br>40 mm</small></p>
-<p class="exif-para" data-xpan><img src="/2026-11/TripToJapan2026SepPart3/KamiisoTorii.avif" alt="Torii"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>800</sub>s<br>ISO 100<br>40 mm</small></p>
-<p>距離神社很遠就能望見礁石上的鳥居, 以及三兩成群的遊客. 鳥居其實不大, 但白色的石材與棕黃的礁岩 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(即傳說中神明降臨的 ｢神磯｣)</span> 和湛藍的海面反差強烈, 依然非常醒目. 磯前神社的最大賣點就是它了. 雖然沒能欣賞鳥居日出, 而且今天風和日麗, 也沒法看到宣傳照裡驚濤駭浪中鳥居這種刺激的場面, 但望著海浪中矗立的鳥居令人心情平靜. </p>
-<p class="exif-para"><img src="/2026-11/TripToJapan2026SepPart3/Torii.avif" alt="Stairs"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>5000</sub>s<br>ISO 100<br>21 mm</small></p>
-<p>眺望了一陣神磯鳥居後我轉身登上台階拜訪神社. 一方面我想幫<a href="https://x.com/_paridae_">米米老師</a>蒐集<a href="https://www.oarai-isosakijinja.net/syuin/">御朱印</a>, 一方面也想為香音老師創作順利祈願. 蒐集御朱印很簡單, 交錢和本子, 稍等片刻就能領取了 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(不過本子最好是專用的御朱印帳, 我本以為米米老師的本子也是可以攤平的線裝本應該沒問題, 但交上去的時候還是被巫女提醒了)</span>; 祈願的話, 為了儀式感我走了全套流程: 先在手水舍按照左手 - 右手 - 漱口 - 左手的順序洗淨汙穢, 然後前往拝殿, 將5円硬幣 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(諧音 ｢ご縁｣)</span> 丟入賽錢箱後行<a href="https://ja.wikipedia.org/wiki/%E4%BA%8C%E7%A4%BC%E4%BA%8C%E6%8B%8D%E6%89%8B%E4%B8%80%E7%A4%BC">二礼二拍手一礼</a>. </p>
-<center class="hr">🙛 🙙</center>
-
-<p class="exif-para" data-xpan><img src="/2026-11/TripToJapan2026SepPart3/Boarding.avif" alt="Boarding"><small class="exif exif-right">f/4<br><sup>1</sup><sub>640</sub>s<br>ISO 100<br>40 mm</small></p>
-<center>把渡輪想象成學園艦 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(航母)</span>, 車輛想象成坦克的話, 這就是個少戰場景完美復原</center><br/>
-
-<p>參拜完神社, 我就散步回碼頭準備登船. 大型車輛裝載作業大概已經開始了一段時間, 原先港口停車場的掛車消失了一半多, 剩下的幾輛從船尾的巨大坡道進入船艙; 小客車與摩托車則從船首的小通道魚貫而入. 觀看了一會夕陽下的機動車裝載後, 散客也開始登船. </p>
-<p>我不是很想住大通鋪 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(最便宜一檔)</span> 又不是很確定能否適應膠囊床 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(次便宜)</span>, 所以選擇了最小的無窗單間. 和很多酒店一樣這其實是個雙人間, 但可以想像如果真的住了兩個人的話會有多麼擁擠. 還好單間至少有獨立浴室, 就憑這點已經好過膠囊床太多⋯⋯ 這段時間渡輪還有吉伊卡哇聯動, 能在船內瞥見不少相關裝飾, 但我對這個作品毫無興趣, 所以也說不出什麼門道.</p>
-<p class="exif-para"><img src="/2026-11/TripToJapan2026SepPart3/Room.avif" alt="Room"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>20</sub>s<br>ISO 100<br>21 mm</small></p>
-<p>不過除了睡眠之外大部分時間應該也沒人會待在房間 ⸺ 登船之後不久就到了晚餐時間, 船上餐廳提供了自助餐, 但我因為中午吃得太多了只能象徵性地取用了一丁點菜餚作為晚餐. 結束用餐後我就來到甲板上散步. </p>
-<p class="exif-para" data-xpan><img src="/2026-11/TripToJapan2026SepPart3/OaraiFullMoon.avif" alt="Sea Gate"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>8</sub>s<br>ISO 800<br>21 mm</small></p>
-<p>到了七點半左右渡輪開始鳴笛, 比日程上寫的略微提前一些出港. 明月高懸, 在大洗這樣光汙染比東京輕多了的地方看起來更是無比明亮. </p>
-<p class="exif-para" data-xpan><img src="/2026-11/TripToJapan2026SepPart3/AftDeck.avif" alt="Aftdeck"><small class="exif exif-right">f/4<br><sup>1</sup><sub>15</sub>s<br>ISO 100<br>21 mm</small></p>
-<p class="exif-para"><img src="/2026-11/TripToJapan2026SepPart3/Chikawa.avif" alt="Chikawa"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>8</sub>s<br>ISO 100<br>21 mm</small></p>
-<p>等到岸邊的燈光也逐漸消失後, 我回到了船艙內. 當然, 睡覺還為時尚早, 我帶上換洗衣物來到大浴場 ⸺ 不愧是日本人, 在這麼小的渡輪上都要塞下一個基本可以算全功能的大浴場 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(唯一缺失的是冰池)</span>. 在船上泡澡體驗平平無奇, 雖然浴場有窗戶但蒸汽繚繞難以看清窗外, 夜空與海基本也是一片漆黑. 但在船上蒸桑拿就挺有趣了, 桑拿房的高溫似乎會放大船的搖晃與引擎的震動, 我雖然不暈船但感覺十分新奇. </p>
-<p>泡完澡我就回房間鑽進被窩, 訂好鬧鐘為明天早起觀賞海上日出做準備. 不過躺在床上準備入睡的時候才發現房間的隔音不太好, 引擎的震動和噪音其實比想像中明顯, 雖然船的搖晃很助眠但還是花了好一陣功夫才睡著. </p>
-<h3 id="Day-7-九月二十六日-苫小牧-札幌-北見"><a href="#Day-7-九月二十六日-苫小牧-札幌-北見" class="headerlink" title="Day 7. 九月二十六日, 苫小牧 - 札幌 - 北見"></a>Day 7. 九月二十六日, 苫小牧 - 札幌 - 北見</h3><p>凌晨四點半準時起床來到甲板. 外面不知道具體幾度, 總之冷得要死, 即便我已經提前準備好了長袖外套, 還是被低溫和海風吹得頭痛. 更糟心的是雲層甚厚, 沒有日出能看. 雲層雖然流動得很快, 但並沒有讓太陽露面的意思, 等到陽光已經照亮天空都不散去, 我只能悻悻在甲板上繞了一圈回到船艙內. 好冷. </p>
-<div style="display: flex; gap: 1.33rem; justify-content: space-between; align-content: flex-start; width: 100vw; translate: -50% 0; position: relative; left: 50%;" class="exif-pair"><div style="flex: 1"><img src="BeforeDawn.avif" alt="Before Dawn" style="width: 100%; height: auto; display: block;" /><small class="exif exif-pair-left">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>21 mm</small></div><div style="flex: 1;"><img src="DeckBeforeDawn.avif" alt="Deck Before Dawn" style="width: 100%; height: auto; display: block;" /><small class="exif exif-pair-right">f/2.8<br><sup>1</sup><sub>30</sub>s<br>ISO 100<br>21 mm</small></div></div><div class="exif-duo exif-duo--pair"><small class="exif-duo__l">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>21 mm</small><small class="exif-duo__r">f/2.8<br><sup>1</sup><sub>30</sub>s<br>ISO 100<br>21 mm</small></div><br />
-
-<p>吃過早餐之後我回到房間睡回籠覺, 一覺睡到將近正午艙內廣播通知即將靠岸才醒. </p>
-<p><img src="/Frames/Events/Japan2026Sep/TomakomaiPort.avif" alt="Tomakomai Port"></p>
-<p class="exif-para" data-xpan><img src="/2026-11/TripToJapan2026SepPart3/TomakomaiPort.avif" alt="Tomakomai Port"><small class="exif exif-right">f/4<br><sup>1</sup><sub>4000</sub>s<br>ISO 100<br>21 mm</small></p>
-<center><a href="https://www.ojipaper.co.jp/">王子製紙</a>標誌性煙囪, 以及遠方的樽前山</center><br/>
-
-<p>苫小牧天氣十分晴朗, 令人懊惱. 這次旅行並沒有在苫小牧停留的計劃, 所以船一靠岸我就和大部分乘客一樣直奔巴士站, 搭上碼頭開往札幌的快速接駁巴士. 北海道的街景與大洗和東京都截然不同: 北海道秋意已濃, 行道樹是紅黃綠交織的狀態 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(這裡行道樹也比東京多)</span>; 苫小牧的民房看起來比大洗稀疏些, 屋頂比起瓦片似乎鐵皮更多? 建築看著現代但卻破舊, 昭示著曾經的輝煌和如今的衰退. </p>
-<p>在巴士發車兩小時後, 我已身處札幌. </p>
-<center class="hr">🙛 🙙</center>
-
-<p class="exif-para"><img src="/2026-11/TripToJapan2026SepPart3/SapporoCityview.avif" alt="Sapporo Cityview"><small class="exif exif-right">f/5.6<br><sup>1</sup><sub>250</sub>s<br>ISO 100<br>21 mm</small></p>
-<p>雖然對札幌也很感興趣, 但我在札幌只能停留一個半小時左右, 甚至不敢離開車站太遠. 好在巴士站邊上就是<a href="https://www.jr-tower.com/t38/">JR塔樓展望台</a>, 我得以不需要擔心錯過接下來的行程登高望遠, 至於更細緻的遊覽就等以後有機會再來吧. 塔樓底部就是JR札幌站和商場, 相當繁華; 展望台位於38層, 遊客寥寥無幾. 展望台本身是非常現代的建築, 沒什麼裝飾, 風格接近Tokyo City View, 但供人休息的長椅不少. 它的洗手間甚至都修在窗邊, 不知道有多少遊客會享受在如廁時俯瞰札幌市景的體驗⋯⋯</p>
-<p class="exif-para" data-xpan><img src="/2026-11/TripToJapan2026SepPart3/SapporoSkyline.avif" alt="Sapporo Skyline"><small class="exif exif-right">f/4<br><sup>1</sup><sub>250</sub>s<br>ISO 100<br>90 mm</small></p>
-<p>往西北方能望見石狩灣以及沿岸的風力發電機, 而其他方向的風景彷彿是縮小版的東京. 夕陽餘暉十分美麗, 但前往北見的巴士5:20就會發車, 我沒有機會欣賞落日的全程和夜景, 戀戀不捨地離開. </p>
-<p>從札幌到北見直達的巴士全程五個小時左右. 發車之後不久夜色就徹底籠罩周圍, 窗外幾乎一片漆黑, 除了依舊明亮的十六夜的圓月之外只能依稀看到模糊的樹影. 百無聊賴下我陷入時斷時續的淺眠, 等到車內廣播通知已經到達西七號線才醒來. 終於到北見了. </p>
 ]]></content>
       <tags>
         <tag>travel</tag>
@@ -2513,82 +2513,6 @@
       </tags>
   </entry>
   <entry>
-    <title>東京遊記2026 (二月篇) Part Ⅳ</title>
-    <url>/2026-02/TripToTokyo2026FebPart4/</url>
-    <content><![CDATA[<p class="exif-para" data-xpan><img src="/2026-02/TripToTokyo2026FebPart4/veil3.avif" alt=""><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>200</sub>s<br>ISO 100<br>18 mm</small></p>
-<h3 id="Day-5-二月十八日-秋葉原-銀座"><a href="#Day-5-二月十八日-秋葉原-銀座" class="headerlink" title="Day 5, 二月十八日, 秋葉原 - 銀座"></a>Day 5, 二月十八日, 秋葉原 - 銀座</h3><p>逛街與血拼的一天. 上午先去秋葉原, 順路先逛了之前來東京時沒能造訪的另兩家二手相機店<a href="https://nisshin-camera.com/"><ruby>にっしんカメラ<rt>Nisshin Camera</rt></ruby></a>和<a href="https://www.cameranonaniwa.co.jp/store/akihabara/"><ruby>レモン<rt>Lemon </rt></ruby>社</a>, 可惜都沒有看到感興趣 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(買得起)</span> 的鏡頭或機身; 然後繼續前往秋葉原廣播會館逛友人推薦的人偶專門店<a href="https://akihabara-radiokaikan.co.jp/shoplist/volks-doll-point/">Doll Point</a>. 在上樓的時候我還沒意識到Doll Point的隔壁就是專賣各類拼裝模型的<a href="https://akihabara-radiokaikan.co.jp/shoplist/volks-hobby-square/">HOBBY SQUARE</a>, 這回可是一箭雙鵰. HOBBY SQUARE不但在販賣拼裝模型, 我造訪時遇上他們開展與油漆商Vallejo合辦的<a href="https://hobby.volks.co.jp/event/vpc/"><ruby>ボークス<rt>Volks</rt> ファレホ<rt>Vallejo</rt>ペイント<rt>Paint</rt>コンテスト<rt>Contest </rt></ruby> 6</a>, 店內展出了近200件參賽作品, 大飽眼福. </p>
-<p class="exif-duo-src"><img src="/2026-02/TripToTokyo2026FebPart4/GAzeta.avif" alt="Gundam Artifact _gallery &lt;"><small class="exif exif-gallery-left">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small><br><img src="/2026-02/TripToTokyo2026FebPart4/Ground.avif" alt="Ground Type _gallery &gt;"><small class="exif exif-gallery-right">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></p><div class="exif-duo exif-duo--gallery"><small class="exif-duo__l">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small><small class="exif-duo__r">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></div>
-<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/Asurada.avif" alt="Asurada"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></p>
-<p class="exif-duo-src"><img src="/2026-02/TripToTokyo2026FebPart4/tomori.avif" alt="Tomori _gallery &lt;"><small class="exif exif-gallery-left">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small><br><img src="/2026-02/TripToTokyo2026FebPart4/letmesoloher.avif" alt="Let Me Solo Her _gallery &gt;"><small class="exif exif-gallery-right">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></p><div class="exif-duo exif-duo--gallery"><small class="exif-duo__l">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small><small class="exif-duo__r">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></div>
-<center>看到高松燈和<a href="https://www.youtube.com/watch?v=1cE-2nFhKpo">Let Me Solo Her</a>同台展出很難不笑出聲</center><br/>
-
-<p class="exif-para" data-xpan><img src="/2026-02/TripToTokyo2026FebPart4/nakashima.avif" alt=""><small class="exif exif-right">f/2<br><sup>1</sup><sub>30</sub>s<br>ISO 100<br>65 mm</small></p>
-<center>也少不了製作塗裝非常精緻的軍模</center><br />
-
-<details>
-    <summary><b>WARNING</b>: 接下來的部分含有人偶照片, 一些讀者可能會產生恐怖谷效應, 請不要展開本模組或者去觀賞攻殼機動隊無印和無罪</summary><br />
-
-<p>緊鄰顧客幾乎全是男性, 沒什麼裝飾可言的HOBBY SQUARE, 隔壁裝潢略帶古雅的Doll Point就像是另一個世界. 我對人偶幾乎沒什麼瞭解, 僅之前在友人家見過一次<a href="https://zh.wikipedia.org/zh-tw/%E7%90%83%E5%9E%8B%E9%97%9C%E7%AF%80%E4%BA%BA%E5%81%B6">BJD娃娃</a>. Doll Point主要販賣SD <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(Super Dollfie)</span> 娃娃與DD <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(Dollfie Dream)</span> 娃娃, 店內展示的人偶皆身著華美服飾, 妝容精緻, 擺放在讓顧客略微俯視觀賞的高度. </p>
-<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/doll1.avif"><small class="exif exif-right">f/2<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></p>
-<p>很神秘的是, 因為我想用平視的角度給人偶們拍照, 所以端著相機透過螢幕觀察, 卻發現當以肉眼､ 略帶俯視的角度觀賞人偶時她們的神態都顯得楚楚可憐, 甚至有些攝人心魄; 但透過相機熒幕以平視的角度觀察時, 她們就失去了那種難以言喻的魔力. </p>
-<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/front.avif"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></p>
-<p class="exif-duo-src"><img src="/2026-02/TripToTokyo2026FebPart4/doll3.avif" alt="Doll Young _gallery &lt;"><small class="exif exif-gallery-left">f/2<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small><br><img src="/2026-02/TripToTokyo2026FebPart4/dress.avif" alt="Dress _gallery &gt;"><small class="exif exif-gallery-right">f/2<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></p><div class="exif-duo exif-duo--gallery"><small class="exif-duo__l">f/2<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small><small class="exif-duo__r">f/2<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></div>
-<p>因為對人偶完全不瞭解, 店鋪也並非博物館&#x2F;美術館而不會對商品做詳盡講解, 我對Doll Point的觀賞僅能止步於走馬觀花, 此時便無比希望那位友人能親自為我講解⋯⋯ </p>
-<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/doll2.avif"><small class="exif exif-right">f/2<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></p>
-</details>
-
-<center class="hr">🙛 🙙</center>
-
-<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/ktst.avif"><small class="exif exif-right">f/1.8<br><sup>1</sup><sub>1400</sub>s<br>ISO 100<br>5.4 mm</small></p>
-<p>離開秋葉原廣播會館前往東京Camera的路上途經秋葉原atré時, 我的目光被<a href="https://bandainamco-am.co.jp/chara_shop/kamitsubaki/">神椿市建設中 × atré</a>的巨大海報吸引. 雖然我打心底厭惡這糟糕動畫, 但被來都來了的心態裹挾, 我還是進入了atré. 人還在門口就能聽到館內正在播放的動畫配樂, 令人血壓升高. 活動的本體是二樓萬代小店販賣的各種神椿市角色周邊, 我興味缺缺掃了一眼便離開了. </p>
-<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/KT.avif"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>125</sub>s<br>ISO 100<br>65 mm</small></p>
-<center class="hr">🙛 🙙</center>
-
-<p>在秋葉原繁華街道的邊緣一家<a href="https://tabelog.com/tokyo/A1310/A131001/13304910/">鰻魚飯店</a>吃過午餐 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(意外發現了山椒粉與山葵泥配鰻魚飯是絕佳組合!)</span> 後, 我來到已造訪過兩次的<a href="https://tokyocamera.net/">東京CAMERA</a>. 這次也在本店有所斬獲 ⸺ 一直以來我都對體型嬌小的鏡頭情有獨鍾, 而這次碰巧被我遇到的是<a href="https://global.canon/en/c-museum/product/s39.html">Canon 35mm ƒ&#x2F;1.8 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(LSM)</span></a>. </p>
-<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/canon35.avif"><small class="exif exif-right">f/1.8<br><sup>1</sup><sub>30</sub>s<br>ISO 100<br>17 mm</small></p>
-<p>本鏡是佳能在1957年為當時仿製徠卡Ⅲ的S系統開發, 它的體積僅有48×28.2mm, 在這驚人的體積內不但做到了ƒ&#x2F;1.8的大光圈, 且即便光圈全開時畫面中心在人像距離也堪稱銳利, 若是將光圈收到ƒ&#x2F;4甚至連邊緣也非常可用, 讓人難以相信這是一枚近70年前設計的鏡頭. 它面世時售價32,000日圓, 而我在東京CAMERA也是以相似的價格買到了本鏡 ⸺ 當然考慮到通脹 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(1957年的32,000日元相當於今日210,000日元)</span> 與本鏡的新舊程度這個價格算是很賺了, 但這還是令我對本鏡的 ｢保值｣ 有些感慨. </p>
-<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/aperture.avif"><small class="exif exif-right">f/1.8<br><sup>1</sup><sub>20</sub>s<br>ISO 125<br>40 mm</small></p>
-<center>與Zeiss C Sonnar 1.5/50 ZM相似的齒輪狀光圈</center>
-
-<center class="hr">🙛 🙙</center>
-
-<p>從東京CAMERA離開時天光尚早, 我決定臨時增加行程, 拐到銀座參觀<a href="https://museum.seiko.co.jp/">精工博物館</a>與<a href="https://www.sonypark.com/">索尼公園</a>. </p>
-<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/smw.avif"><small class="exif exif-right">f/1.6<br><sup>1</sup><sub>560</sub>s<br>ISO 32<br>4.2 mm</small></p>
-<p>之所以想來參觀精工博物館, 一是因為我是Epson R-D1用家, 而這台機器正是當年精工技術集大成之作, 之前造訪<a href="/2025-03/TripToTokyo2025Part2/">尼康博物館</a>時看到的35Ti&#x2F;28Ti上獨特的儀表盤也是精工的傑作; 二是我還擁有一塊<a href="https://music.sii.co.jp/mw">精工節拍器手錶</a> <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(雖然這塊手錶算是精工樂器部門出品, 而非傳統意義上的精工手錶)</span>. 博物館位於銀座一棟非常狹窄的小樓內, 樓層間只能透過唯一一部直梯聯通, 好在參觀者寥寥不至於造成大堵車. 展館大體上按照主題分區, 不過每個主題又基本對應精工的某個發展時段, 參觀起來很有循序漸進感. </p>
-<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/timer.avif"><small class="exif exif-right">f/2.2<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></p>
-<p>我選擇從地下一層開始參觀. 地下展示的主要是作為精工值得誇耀的技術結晶: 為奧運會等頂級賽事打造的精密計時裝置, 還有潛水錶､ 深空錶這些頗為特殊的作品. 不過換句話說就是和普通人沒什麼關係的一層⋯⋯ </p>
-<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/melt.avif"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></p>
-<p>往上走到二樓 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(一樓是接待處和紀念品店)</span>, 講述了精工的創業歷程 ⸺ 基本上相當於<a href="https://zh.wikipedia.org/zh-tw/%E6%9C%8D%E9%83%A8%E9%87%91%E5%A4%AA%E9%83%8E">服部金太郎</a>的個人傳記. 從看到鐘錶成為流行物品的商機而進行倒賣獲利到開設屬於自己的鐘錶製造工廠, 是非常典型的勵志故事, 甚至也有跌宕起伏的部分 ⸺ 關東大地震讓精工蒙受巨大損失, 之後重振旗鼓最終推出第一款冠名SEIKO的手錶. 另外, 他的經營理念 ｢永遠領先一步｣ 其實還有後半句: ｢ただし、ただ一歩だけでよい。何歩も先に進みすぎると、世間とあまり離れて予言者に近くなってしまう。商人が予言者になってしまってはいけない <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(但是, 只要領先一步就好. 若走得太前, 將成為偏離民意的預言家. 商人不該成為預言家)</span>｣. 看到這裡我的腦海裡自動蹦出了微軟的各種被視為領先太多步而最終夭折的產品與理念, 倍感唏噓. </p>
-<p>繼續乘電梯前往三樓, 本層是對 ｢計時｣ 這一概念的系統介紹. 從日晷､ 水鐘和沙漏到鐘擺, 介紹了世界各地古代到近代最具代表性的計時手段. 其中很多計時方案的展示都和我以前在<a href="https://www.rmg.co.uk/royal-observatory">格林威治皇家天文台博物館</a>參觀時所見一致. 和格林威治不同, 既然是精工博物館那就必然要展出一些日本獨有的計時手段, 即和時計. </p>
-<p class="exif-duo-src"><img src="/2026-02/TripToTokyo2026FebPart4/watokei1.avif" alt="_gallery &lt;"><small class="exif exif-gallery-left">f/2<br><sup>1</sup><sub>30</sub>s<br>ISO 100<br>65 mm</small><br><img src="/2026-02/TripToTokyo2026FebPart4/watokei2.avif" alt="_gallery &gt;"><small class="exif exif-gallery-right">f/2<br><sup>1</sup><sub>30</sub>s<br>ISO 100<br>65 mm</small></p><div class="exif-duo exif-duo--gallery"><small class="exif-duo__l">f/2<br><sup>1</sup><sub>30</sub>s<br>ISO 100<br>65 mm</small><small class="exif-duo__r">f/2<br><sup>1</sup><sub>30</sub>s<br>ISO 100<br>65 mm</small></div>
-<center>和時計的錶盤設計也多種多樣</center><br/>
-
-<p>來到四樓映入眼簾的就是大家都比較熟悉的現代手錶了. 本層展示了從精工第一款手錶<a href="https://museum.seiko.co.jp/collections/watch_previousterm/collect004/">Laurel</a>到第一款石英錶<a href="https://museum.seiko.co.jp/collections/watch_latestage/collect020/">Quartz Astron</a>. 五樓則是我個人認為最有趣的一層樓, 它的主題是 ｢各式各樣的時間｣, 展出了各種千奇百怪的鐘錶產品, 既有在中國已經被山寨得全民皆知的奧特曼､ 皮卡丘座鐘, 也有讓極客們津津樂道的<a href="https://by.seiko-design.com/140th/topic/58.html">腕上電腦</a>, 更不乏宛如精美珠寶的裝飾性鐘錶. </p>
-<div style="display: flex; gap: 1.33rem; justify-content: space-between; align-content: flex-start; width: 100vw; translate: -50% 0; position: relative; left: 50%;" class="exif-pair"><div style="flex: 1"><img src="pooh.avif" alt="Pooh" style="width: 100%; height: auto; display: block;" /><small class="exif exif-pair-left">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></div><div style="flex: 1;"><img src="zippo.avif" alt="Zippo" style="width: 100%; height: auto; display: block;" /><small class="exif exif-pair-right">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></div></div><div class="exif-duo exif-duo--pair"><small class="exif-duo__l">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small><small class="exif-duo__r">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></div><br />
-
-<p>博物館在2024年新增了位於六樓的Grand Seiko展覽館, 但我對純粹的奢侈品手錶沒什麼興趣, 只是略微看了一眼就結束了這次觀賞. </p>
-<center class="hr">🙛 🙙</center>
-
-<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/parkentrance.avif"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>250</sub>s<br>ISO 100<br>18 mm</small></p>
-<p>索尼公園是16年索尼<a href="https://www.pingwest.com/a/139522">賣大樓</a>之後於原址重新建造的五層建築. 地面上的部分若從遠處觀看會認為是還包著腳手架, 尚未完工的混凝土毛坯, 但走近觀察便會發現發現那些腳手架一般的鋼架是排列規整的建構, 他們與混凝土的部分一同構建了索尼公園在銀座中心有些格格不入的粗野主義外觀. 靠近地面的兩層為半開放空間, 從外側能瞥見內部巨大的階梯, 在以玻璃幕牆為主的銀座中心彷彿齜牙咧嘴的灰色怪物, 令人側目; 但這混凝土與鋼筋的灰色間又點綴著不少色彩鮮豔的海報與溫暖的燈光, 產生了強烈的視覺衝擊. </p>
-<div style="display: flex; gap: 1.33rem; justify-content: space-between; align-content: flex-start; width: 100vw; translate: -50% 0; position: relative; left: 50%;" class="exif-pair"><div style="flex: 1"><img src="parkinner.avif" alt="Inner Park" style="width: 100%; height: auto; display: block;" /><small class="exif exif-pair-left">f/2.8<br><sup>1</sup><sub>1000</sub>s<br>ISO 100<br>18 mm</small></div><div style="flex: 1;"><img src="2f.avif" alt="2F" style="width: 100%; height: auto; display: block;" /><small class="exif exif-pair-right">f/2.8<br><sup>1</sup><sub>640</sub>s<br>ISO 100<br>18 mm</small></div></div><div class="exif-duo exif-duo--pair"><small class="exif-duo__l">f/2.8<br><sup>1</sup><sub>1000</sub>s<br>ISO 100<br>18 mm</small><small class="exif-duo__r">f/2.8<br><sup>1</sup><sub>640</sub>s<br>ISO 100<br>18 mm</small></div><br />
-
-<p>進入這個構造內部便會看到巨大的階梯, 我登上這坡度平緩的巨大階梯通往三樓的展廳參觀<a href="https://www.sonypark.com/activity/015/">a chair is not alone 52人の椅子ものがたり</a>展覽. 在有如大教室搬的空間內整齊排列著52把形態各異的椅子, 每把椅子上方懸掛著各自藝術家的介紹與購買連結. 這個空間讓我想起了以前在<a href="https://www.ngv.vic.gov.au/multimedia/tags/furniture/">NGV</a>觀看過的一場<a href="https://www.ngv.vic.gov.au/exhibition/creating-the-contemporary-chair/">椅子特展</a>, 但和NGV的展覽不同, 索尼公園這裡的椅子全都是參展的藝術家們使用過的椅子, 而他們全都是待售商品, 在介紹牌上也都附屬了購買連結 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(當我造訪時大部分椅子都已經被預定)</span>. 當然, 按照索尼公園的慣例, 購買這些椅子產生的利潤也會有一部分捐贈給索尼旗下的慈善機構, 這也很難讓本展覽擺脫拍賣會的怪異感. </p>
-<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/52chairs.avif"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>20</sub>s<br>ISO 100<br>18 mm</small></p>
-<p>當下四樓五樓尚在備展中, 於是我乘坐電梯來到地下二層, 此處正舉辦<a href="https://www.sonypark.com/activity/016/">本の公園</a>活動. 本活動是由<a href="https://podcasts.apple.com/jp/podcast/%E6%9C%AC%E3%81%AE%E6%83%91%E6%98%9F/id1792099907">主辦者</a>精選而萬冊 ｢難以定價｣ 的舊書彙集至此, 讓來訪者閱讀後選擇是否將其帶走 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(本活動不直接售賣書籍, 想要帶走書籍需要購買一個帆布袋, 書算是帆布袋的贈品?)</span> 的實驗. 對於日語只能算三腳貓的我來講, 即便對這場活動的初心十分感興趣也只能從中穿行而過. </p>
-<p>回到地面的途中, 我注意到地下空間裡飄動著很多巨大的帳幔. 這些帳幔上印製著由藝術家<a href="https://www.kyotaro.org/">林 響太朗</a>拍攝, 因長曝光而具有如流水般質感的攝影作品, 隨風擺動而打破了四面混凝土帶來的沉悶. </p>
-<p class="exif-para" data-xpan><img src="/2026-02/TripToTokyo2026FebPart4/veil1.avif" alt=""><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>80</sub>s<br>ISO 100<br>18 mm</small></p>
-<p class="exif-para" data-xpan><img src="/2026-02/TripToTokyo2026FebPart4/veil2.avif" alt=""><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>18 mm</small></p>
-<center class="hr">🙛 🙙</center>
-
-<p class="exif-para" data-xpan><img src="/2026-02/TripToTokyo2026FebPart4/ProcessionSpin.avif" alt=""><small class="exif exif-right">f/2<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>18 mm</small></p>
-<p>作為一天的收尾, 在結束參觀去銀座站搭電車回家時我在站內通道看到了這個<a href="https://jptca.org/news/20251215-18868/">非常有衝擊力的浮雕作品</a>, 沒想到居然是大友克洋的原畫. 東京的很多地鐵聯通道路裡都有擺設一些藝術品, 但這浮雕是大約有兩米高, 六七米寬的巨型裝置, 在空無一人的地下通道裡默默散發著威壓, 觀感甚是獨特.</p>
-]]></content>
-      <tags>
-        <tag>travel</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>東京遊記2026 (二月篇) Part Ⅴ</title>
     <url>/2026-02/TripToTokyo2026FebPart5/</url>
     <content><![CDATA[<p class="exif-para" data-xpan><img src="/2026-02/TripToTokyo2026FebPart5/lattest.avif" alt=""><small class="exif exif-right">f/2<br><sup>1</sup><sub>250</sub>s<br>ISO 100<br>90 mm</small></p>
@@ -2702,6 +2626,82 @@
 <p>到開場時間後, 大家都從先前拿到資料袋 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(居然是香音老師和琉華小姐協助分發的!)</span> 中取出題目閱覽. 我彷彿聽到了周遭的嘆氣聲, 但我完全沒功夫理會, 因為哪怕會場的螢幕上已經寫了一些提示我甚至都無法勉強看懂很多題目⋯⋯ 等時限到達香音老師公佈答案時, 我發現自己只做對了1&#x2F;3左右的題目. 令我驚喜的是, 所有謎題的答案最後拼出的最終暗號居然是 ｢<a href="https://www.youtube.com/watch?v=LEjZ3lJPzN0">藍悼花</a>｣! </p>
 <p>活動終於結束, 我戀戀不捨地離開Live Mixa回到住處, 整理行李. </p>
 <h3 id="Day-7"><a href="#Day-7" class="headerlink" title="Day 7"></a>Day 7</h3><p>大部分時候旅行對我而言就是非日常與日常的界限. 雖然我已經回到了日常, 但我仍未復歸現實.  </p>
+]]></content>
+      <tags>
+        <tag>travel</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>東京遊記2026 (二月篇) Part Ⅳ</title>
+    <url>/2026-02/TripToTokyo2026FebPart4/</url>
+    <content><![CDATA[<p class="exif-para" data-xpan><img src="/2026-02/TripToTokyo2026FebPart4/veil3.avif" alt=""><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>200</sub>s<br>ISO 100<br>18 mm</small></p>
+<h3 id="Day-5-二月十八日-秋葉原-銀座"><a href="#Day-5-二月十八日-秋葉原-銀座" class="headerlink" title="Day 5, 二月十八日, 秋葉原 - 銀座"></a>Day 5, 二月十八日, 秋葉原 - 銀座</h3><p>逛街與血拼的一天. 上午先去秋葉原, 順路先逛了之前來東京時沒能造訪的另兩家二手相機店<a href="https://nisshin-camera.com/"><ruby>にっしんカメラ<rt>Nisshin Camera</rt></ruby></a>和<a href="https://www.cameranonaniwa.co.jp/store/akihabara/"><ruby>レモン<rt>Lemon </rt></ruby>社</a>, 可惜都沒有看到感興趣 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(買得起)</span> 的鏡頭或機身; 然後繼續前往秋葉原廣播會館逛友人推薦的人偶專門店<a href="https://akihabara-radiokaikan.co.jp/shoplist/volks-doll-point/">Doll Point</a>. 在上樓的時候我還沒意識到Doll Point的隔壁就是專賣各類拼裝模型的<a href="https://akihabara-radiokaikan.co.jp/shoplist/volks-hobby-square/">HOBBY SQUARE</a>, 這回可是一箭雙鵰. HOBBY SQUARE不但在販賣拼裝模型, 我造訪時遇上他們開展與油漆商Vallejo合辦的<a href="https://hobby.volks.co.jp/event/vpc/"><ruby>ボークス<rt>Volks</rt> ファレホ<rt>Vallejo</rt>ペイント<rt>Paint</rt>コンテスト<rt>Contest </rt></ruby> 6</a>, 店內展出了近200件參賽作品, 大飽眼福. </p>
+<p class="exif-duo-src"><img src="/2026-02/TripToTokyo2026FebPart4/GAzeta.avif" alt="Gundam Artifact _gallery &lt;"><small class="exif exif-gallery-left">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small><br><img src="/2026-02/TripToTokyo2026FebPart4/Ground.avif" alt="Ground Type _gallery &gt;"><small class="exif exif-gallery-right">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></p><div class="exif-duo exif-duo--gallery"><small class="exif-duo__l">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small><small class="exif-duo__r">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></div>
+<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/Asurada.avif" alt="Asurada"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></p>
+<p class="exif-duo-src"><img src="/2026-02/TripToTokyo2026FebPart4/tomori.avif" alt="Tomori _gallery &lt;"><small class="exif exif-gallery-left">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small><br><img src="/2026-02/TripToTokyo2026FebPart4/letmesoloher.avif" alt="Let Me Solo Her _gallery &gt;"><small class="exif exif-gallery-right">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></p><div class="exif-duo exif-duo--gallery"><small class="exif-duo__l">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small><small class="exif-duo__r">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></div>
+<center>看到高松燈和<a href="https://www.youtube.com/watch?v=1cE-2nFhKpo">Let Me Solo Her</a>同台展出很難不笑出聲</center><br/>
+
+<p class="exif-para" data-xpan><img src="/2026-02/TripToTokyo2026FebPart4/nakashima.avif" alt=""><small class="exif exif-right">f/2<br><sup>1</sup><sub>30</sub>s<br>ISO 100<br>65 mm</small></p>
+<center>也少不了製作塗裝非常精緻的軍模</center><br />
+
+<details>
+    <summary><b>WARNING</b>: 接下來的部分含有人偶照片, 一些讀者可能會產生恐怖谷效應, 請不要展開本模組或者去觀賞攻殼機動隊無印和無罪</summary><br />
+
+<p>緊鄰顧客幾乎全是男性, 沒什麼裝飾可言的HOBBY SQUARE, 隔壁裝潢略帶古雅的Doll Point就像是另一個世界. 我對人偶幾乎沒什麼瞭解, 僅之前在友人家見過一次<a href="https://zh.wikipedia.org/zh-tw/%E7%90%83%E5%9E%8B%E9%97%9C%E7%AF%80%E4%BA%BA%E5%81%B6">BJD娃娃</a>. Doll Point主要販賣SD <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(Super Dollfie)</span> 娃娃與DD <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(Dollfie Dream)</span> 娃娃, 店內展示的人偶皆身著華美服飾, 妝容精緻, 擺放在讓顧客略微俯視觀賞的高度. </p>
+<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/doll1.avif"><small class="exif exif-right">f/2<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></p>
+<p>很神秘的是, 因為我想用平視的角度給人偶們拍照, 所以端著相機透過螢幕觀察, 卻發現當以肉眼､ 略帶俯視的角度觀賞人偶時她們的神態都顯得楚楚可憐, 甚至有些攝人心魄; 但透過相機熒幕以平視的角度觀察時, 她們就失去了那種難以言喻的魔力. </p>
+<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/front.avif"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></p>
+<p class="exif-duo-src"><img src="/2026-02/TripToTokyo2026FebPart4/doll3.avif" alt="Doll Young _gallery &lt;"><small class="exif exif-gallery-left">f/2<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small><br><img src="/2026-02/TripToTokyo2026FebPart4/dress.avif" alt="Dress _gallery &gt;"><small class="exif exif-gallery-right">f/2<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></p><div class="exif-duo exif-duo--gallery"><small class="exif-duo__l">f/2<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small><small class="exif-duo__r">f/2<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></div>
+<p>因為對人偶完全不瞭解, 店鋪也並非博物館&#x2F;美術館而不會對商品做詳盡講解, 我對Doll Point的觀賞僅能止步於走馬觀花, 此時便無比希望那位友人能親自為我講解⋯⋯ </p>
+<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/doll2.avif"><small class="exif exif-right">f/2<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></p>
+</details>
+
+<center class="hr">🙛 🙙</center>
+
+<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/ktst.avif"><small class="exif exif-right">f/1.8<br><sup>1</sup><sub>1400</sub>s<br>ISO 100<br>5.4 mm</small></p>
+<p>離開秋葉原廣播會館前往東京Camera的路上途經秋葉原atré時, 我的目光被<a href="https://bandainamco-am.co.jp/chara_shop/kamitsubaki/">神椿市建設中 × atré</a>的巨大海報吸引. 雖然我打心底厭惡這糟糕動畫, 但被來都來了的心態裹挾, 我還是進入了atré. 人還在門口就能聽到館內正在播放的動畫配樂, 令人血壓升高. 活動的本體是二樓萬代小店販賣的各種神椿市角色周邊, 我興味缺缺掃了一眼便離開了. </p>
+<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/KT.avif"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>125</sub>s<br>ISO 100<br>65 mm</small></p>
+<center class="hr">🙛 🙙</center>
+
+<p>在秋葉原繁華街道的邊緣一家<a href="https://tabelog.com/tokyo/A1310/A131001/13304910/">鰻魚飯店</a>吃過午餐 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(意外發現了山椒粉與山葵泥配鰻魚飯是絕佳組合!)</span> 後, 我來到已造訪過兩次的<a href="https://tokyocamera.net/">東京CAMERA</a>. 這次也在本店有所斬獲 ⸺ 一直以來我都對體型嬌小的鏡頭情有獨鍾, 而這次碰巧被我遇到的是<a href="https://global.canon/en/c-museum/product/s39.html">Canon 35mm ƒ&#x2F;1.8 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(LSM)</span></a>. </p>
+<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/canon35.avif"><small class="exif exif-right">f/1.8<br><sup>1</sup><sub>30</sub>s<br>ISO 100<br>17 mm</small></p>
+<p>本鏡是佳能在1957年為當時仿製徠卡Ⅲ的S系統開發, 它的體積僅有48×28.2mm, 在這驚人的體積內不但做到了ƒ&#x2F;1.8的大光圈, 且即便光圈全開時畫面中心在人像距離也堪稱銳利, 若是將光圈收到ƒ&#x2F;4甚至連邊緣也非常可用, 讓人難以相信這是一枚近70年前設計的鏡頭. 它面世時售價32,000日圓, 而我在東京CAMERA也是以相似的價格買到了本鏡 ⸺ 當然考慮到通脹 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(1957年的32,000日元相當於今日210,000日元)</span> 與本鏡的新舊程度這個價格算是很賺了, 但這還是令我對本鏡的 ｢保值｣ 有些感慨. </p>
+<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/aperture.avif"><small class="exif exif-right">f/1.8<br><sup>1</sup><sub>20</sub>s<br>ISO 125<br>40 mm</small></p>
+<center>與Zeiss C Sonnar 1.5/50 ZM相似的齒輪狀光圈</center>
+
+<center class="hr">🙛 🙙</center>
+
+<p>從東京CAMERA離開時天光尚早, 我決定臨時增加行程, 拐到銀座參觀<a href="https://museum.seiko.co.jp/">精工博物館</a>與<a href="https://www.sonypark.com/">索尼公園</a>. </p>
+<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/smw.avif"><small class="exif exif-right">f/1.6<br><sup>1</sup><sub>560</sub>s<br>ISO 32<br>4.2 mm</small></p>
+<p>之所以想來參觀精工博物館, 一是因為我是Epson R-D1用家, 而這台機器正是當年精工技術集大成之作, 之前造訪<a href="/2025-03/TripToTokyo2025Part2/">尼康博物館</a>時看到的35Ti&#x2F;28Ti上獨特的儀表盤也是精工的傑作; 二是我還擁有一塊<a href="https://music.sii.co.jp/mw">精工節拍器手錶</a> <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(雖然這塊手錶算是精工樂器部門出品, 而非傳統意義上的精工手錶)</span>. 博物館位於銀座一棟非常狹窄的小樓內, 樓層間只能透過唯一一部直梯聯通, 好在參觀者寥寥不至於造成大堵車. 展館大體上按照主題分區, 不過每個主題又基本對應精工的某個發展時段, 參觀起來很有循序漸進感. </p>
+<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/timer.avif"><small class="exif exif-right">f/2.2<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></p>
+<p>我選擇從地下一層開始參觀. 地下展示的主要是作為精工值得誇耀的技術結晶: 為奧運會等頂級賽事打造的精密計時裝置, 還有潛水錶､ 深空錶這些頗為特殊的作品. 不過換句話說就是和普通人沒什麼關係的一層⋯⋯ </p>
+<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/melt.avif"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></p>
+<p>往上走到二樓 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(一樓是接待處和紀念品店)</span>, 講述了精工的創業歷程 ⸺ 基本上相當於<a href="https://zh.wikipedia.org/zh-tw/%E6%9C%8D%E9%83%A8%E9%87%91%E5%A4%AA%E9%83%8E">服部金太郎</a>的個人傳記. 從看到鐘錶成為流行物品的商機而進行倒賣獲利到開設屬於自己的鐘錶製造工廠, 是非常典型的勵志故事, 甚至也有跌宕起伏的部分 ⸺ 關東大地震讓精工蒙受巨大損失, 之後重振旗鼓最終推出第一款冠名SEIKO的手錶. 另外, 他的經營理念 ｢永遠領先一步｣ 其實還有後半句: ｢ただし、ただ一歩だけでよい。何歩も先に進みすぎると、世間とあまり離れて予言者に近くなってしまう。商人が予言者になってしまってはいけない <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(但是, 只要領先一步就好. 若走得太前, 將成為偏離民意的預言家. 商人不該成為預言家)</span>｣. 看到這裡我的腦海裡自動蹦出了微軟的各種被視為領先太多步而最終夭折的產品與理念, 倍感唏噓. </p>
+<p>繼續乘電梯前往三樓, 本層是對 ｢計時｣ 這一概念的系統介紹. 從日晷､ 水鐘和沙漏到鐘擺, 介紹了世界各地古代到近代最具代表性的計時手段. 其中很多計時方案的展示都和我以前在<a href="https://www.rmg.co.uk/royal-observatory">格林威治皇家天文台博物館</a>參觀時所見一致. 和格林威治不同, 既然是精工博物館那就必然要展出一些日本獨有的計時手段, 即和時計. </p>
+<p class="exif-duo-src"><img src="/2026-02/TripToTokyo2026FebPart4/watokei1.avif" alt="_gallery &lt;"><small class="exif exif-gallery-left">f/2<br><sup>1</sup><sub>30</sub>s<br>ISO 100<br>65 mm</small><br><img src="/2026-02/TripToTokyo2026FebPart4/watokei2.avif" alt="_gallery &gt;"><small class="exif exif-gallery-right">f/2<br><sup>1</sup><sub>30</sub>s<br>ISO 100<br>65 mm</small></p><div class="exif-duo exif-duo--gallery"><small class="exif-duo__l">f/2<br><sup>1</sup><sub>30</sub>s<br>ISO 100<br>65 mm</small><small class="exif-duo__r">f/2<br><sup>1</sup><sub>30</sub>s<br>ISO 100<br>65 mm</small></div>
+<center>和時計的錶盤設計也多種多樣</center><br/>
+
+<p>來到四樓映入眼簾的就是大家都比較熟悉的現代手錶了. 本層展示了從精工第一款手錶<a href="https://museum.seiko.co.jp/collections/watch_previousterm/collect004/">Laurel</a>到第一款石英錶<a href="https://museum.seiko.co.jp/collections/watch_latestage/collect020/">Quartz Astron</a>. 五樓則是我個人認為最有趣的一層樓, 它的主題是 ｢各式各樣的時間｣, 展出了各種千奇百怪的鐘錶產品, 既有在中國已經被山寨得全民皆知的奧特曼､ 皮卡丘座鐘, 也有讓極客們津津樂道的<a href="https://by.seiko-design.com/140th/topic/58.html">腕上電腦</a>, 更不乏宛如精美珠寶的裝飾性鐘錶. </p>
+<div style="display: flex; gap: 1.33rem; justify-content: space-between; align-content: flex-start; width: 100vw; translate: -50% 0; position: relative; left: 50%;" class="exif-pair"><div style="flex: 1"><img src="pooh.avif" alt="Pooh" style="width: 100%; height: auto; display: block;" /><small class="exif exif-pair-left">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></div><div style="flex: 1;"><img src="zippo.avif" alt="Zippo" style="width: 100%; height: auto; display: block;" /><small class="exif exif-pair-right">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></div></div><div class="exif-duo exif-duo--pair"><small class="exif-duo__l">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small><small class="exif-duo__r">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>65 mm</small></div><br />
+
+<p>博物館在2024年新增了位於六樓的Grand Seiko展覽館, 但我對純粹的奢侈品手錶沒什麼興趣, 只是略微看了一眼就結束了這次觀賞. </p>
+<center class="hr">🙛 🙙</center>
+
+<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/parkentrance.avif"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>250</sub>s<br>ISO 100<br>18 mm</small></p>
+<p>索尼公園是16年索尼<a href="https://www.pingwest.com/a/139522">賣大樓</a>之後於原址重新建造的五層建築. 地面上的部分若從遠處觀看會認為是還包著腳手架, 尚未完工的混凝土毛坯, 但走近觀察便會發現發現那些腳手架一般的鋼架是排列規整的建構, 他們與混凝土的部分一同構建了索尼公園在銀座中心有些格格不入的粗野主義外觀. 靠近地面的兩層為半開放空間, 從外側能瞥見內部巨大的階梯, 在以玻璃幕牆為主的銀座中心彷彿齜牙咧嘴的灰色怪物, 令人側目; 但這混凝土與鋼筋的灰色間又點綴著不少色彩鮮豔的海報與溫暖的燈光, 產生了強烈的視覺衝擊. </p>
+<div style="display: flex; gap: 1.33rem; justify-content: space-between; align-content: flex-start; width: 100vw; translate: -50% 0; position: relative; left: 50%;" class="exif-pair"><div style="flex: 1"><img src="parkinner.avif" alt="Inner Park" style="width: 100%; height: auto; display: block;" /><small class="exif exif-pair-left">f/2.8<br><sup>1</sup><sub>1000</sub>s<br>ISO 100<br>18 mm</small></div><div style="flex: 1;"><img src="2f.avif" alt="2F" style="width: 100%; height: auto; display: block;" /><small class="exif exif-pair-right">f/2.8<br><sup>1</sup><sub>640</sub>s<br>ISO 100<br>18 mm</small></div></div><div class="exif-duo exif-duo--pair"><small class="exif-duo__l">f/2.8<br><sup>1</sup><sub>1000</sub>s<br>ISO 100<br>18 mm</small><small class="exif-duo__r">f/2.8<br><sup>1</sup><sub>640</sub>s<br>ISO 100<br>18 mm</small></div><br />
+
+<p>進入這個構造內部便會看到巨大的階梯, 我登上這坡度平緩的巨大階梯通往三樓的展廳參觀<a href="https://www.sonypark.com/activity/015/">a chair is not alone 52人の椅子ものがたり</a>展覽. 在有如大教室搬的空間內整齊排列著52把形態各異的椅子, 每把椅子上方懸掛著各自藝術家的介紹與購買連結. 這個空間讓我想起了以前在<a href="https://www.ngv.vic.gov.au/multimedia/tags/furniture/">NGV</a>觀看過的一場<a href="https://www.ngv.vic.gov.au/exhibition/creating-the-contemporary-chair/">椅子特展</a>, 但和NGV的展覽不同, 索尼公園這裡的椅子全都是參展的藝術家們使用過的椅子, 而他們全都是待售商品, 在介紹牌上也都附屬了購買連結 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(當我造訪時大部分椅子都已經被預定)</span>. 當然, 按照索尼公園的慣例, 購買這些椅子產生的利潤也會有一部分捐贈給索尼旗下的慈善機構, 這也很難讓本展覽擺脫拍賣會的怪異感. </p>
+<p class="exif-para"><img src="/2026-02/TripToTokyo2026FebPart4/52chairs.avif"><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>20</sub>s<br>ISO 100<br>18 mm</small></p>
+<p>當下四樓五樓尚在備展中, 於是我乘坐電梯來到地下二層, 此處正舉辦<a href="https://www.sonypark.com/activity/016/">本の公園</a>活動. 本活動是由<a href="https://podcasts.apple.com/jp/podcast/%E6%9C%AC%E3%81%AE%E6%83%91%E6%98%9F/id1792099907">主辦者</a>精選而萬冊 ｢難以定價｣ 的舊書彙集至此, 讓來訪者閱讀後選擇是否將其帶走 <span style="font-weight: 600; font-size: 0.87em; color: color-mix(in srgb, currentColor 72%, transparent)">(本活動不直接售賣書籍, 想要帶走書籍需要購買一個帆布袋, 書算是帆布袋的贈品?)</span> 的實驗. 對於日語只能算三腳貓的我來講, 即便對這場活動的初心十分感興趣也只能從中穿行而過. </p>
+<p>回到地面的途中, 我注意到地下空間裡飄動著很多巨大的帳幔. 這些帳幔上印製著由藝術家<a href="https://www.kyotaro.org/">林 響太朗</a>拍攝, 因長曝光而具有如流水般質感的攝影作品, 隨風擺動而打破了四面混凝土帶來的沉悶. </p>
+<p class="exif-para" data-xpan><img src="/2026-02/TripToTokyo2026FebPart4/veil1.avif" alt=""><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>80</sub>s<br>ISO 100<br>18 mm</small></p>
+<p class="exif-para" data-xpan><img src="/2026-02/TripToTokyo2026FebPart4/veil2.avif" alt=""><small class="exif exif-right">f/2.8<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>18 mm</small></p>
+<center class="hr">🙛 🙙</center>
+
+<p class="exif-para" data-xpan><img src="/2026-02/TripToTokyo2026FebPart4/ProcessionSpin.avif" alt=""><small class="exif exif-right">f/2<br><sup>1</sup><sub>60</sub>s<br>ISO 100<br>18 mm</small></p>
+<p>作為一天的收尾, 在結束參觀去銀座站搭電車回家時我在站內通道看到了這個<a href="https://jptca.org/news/20251215-18868/">非常有衝擊力的浮雕作品</a>, 沒想到居然是大友克洋的原畫. 東京的很多地鐵聯通道路裡都有擺設一些藝術品, 但這浮雕是大約有兩米高, 六七米寬的巨型裝置, 在空無一人的地下通道裡默默散發著威壓, 觀感甚是獨特.</p>
 ]]></content>
       <tags>
         <tag>travel</tag>
