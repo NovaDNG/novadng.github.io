@@ -30,7 +30,7 @@
    ============================================================ */
 
 :root {
-  --honoka-page: 234 230 226; /* 頁の地色。この頁は明色のみ（front matter の darkmode: false） */
+  --honoka-page: 251 249 252; /* 頁の地色＝横長写真の地の色（#FBF9FC）。この頁は明色のみ（front matter の darkmode: false） */
   --honoka-blue: #007bbb;     /* 鏈接の青（yoishigure.css と同じ） */
 
   /* 以下は横画面の寸法 */
@@ -38,6 +38,7 @@
   --honoka-gap: var(--space-2xl);   /* 欄と欄の間 */
   --honoka-top: 1.33rem;             /* 欄の上余白。横捲りの欄は上下にはみ出た分を切るので、一行目の字形の頭の分を空ける */
   --honoka-bottom: var(--space-lg); /* 欄の下余白。導覧の下端もこれに揃える */
+  --honoka-masthead-gap: 2.25rem;   /* 名前・漢字名・職称の字面の間（横縦共通） */
 
   /* 全欄の高さ。海報はこの高さから幅が決まる
      （Chrome だけの grid 再計算に頼らないので、Firefox・Safari でも同じ結果になる） */
@@ -121,6 +122,11 @@
   }
 }
 
+/* 頁の地色。主題は html に #eae6e2 を塗る（layout.ejs の critical-theme-bg と custom.css） */
+html {
+  background: rgb(var(--honoka-page));
+}
+
 /* 入場は不透明度だけにする（主題の transform があると、固定背景が .trans に閉じ込められる） */
 .trans {
   animation-name: honoka-in;
@@ -163,6 +169,25 @@ h1.page-title {
   margin: 2rem 0;
   font-size: 3.33rem;
   font-style: italic;
+}
+
+/* 名前・漢字名・職称の間を字面で揃える。行の箱を、名前は並び線（ベースライン）まで、
+   漢字名は欧文の大文字の頭から並び線まで、職称は大文字の頭から詰め、間は --honoka-masthead-gap だけにする
+   （K の飾りの降りは箱の外にはみ出る）。text-box は Safari 18.2・Chrome 133 以降。
+   行の高さ 0 のままだと Safari は詰めないので、名前は 1 にする */
+.hcol-group:nth-child(2) .masthead > h4 {
+  line-height: 1;
+  margin-bottom: var(--honoka-masthead-gap);
+  text-box: trim-end cap alphabetic;
+}
+
+.hcol-group:nth-child(2) .masthead > h4 + p {
+  margin-bottom: var(--honoka-masthead-gap);
+  text-box: trim-both cap alphabetic;
+}
+
+.hcol-group:nth-child(2) .masthead > h4 + p + p {
+  text-box: trim-start cap alphabetic;
 }
 
 /* 欧文（latin-wrap.js が付ける）。大きくしても行間が揃うよう、行の高さは字の大きさ分だけにする */
@@ -342,6 +367,7 @@ body.page-yoishigure .depth-breadcrumb--sections a:not(.icon):not(.headerlink):i
     align-content: flex-start;
     row-gap: var(--space-xl);
     height: var(--honoka-h);
+    max-height: none; /* 主題の折り返しの上限（画面の高さ）ではなく --honoka-h に合わせる */
     max-width: none;
   }
 
@@ -371,10 +397,15 @@ body.page-yoishigure .depth-breadcrumb--sections a:not(.icon):not(.headerlink):i
 
   /* ── 近日公演：海報の下に引用一行 ── */
 
+  /* 主題の折り返し（縦書き方向の flex）は使わず、横書きの縦一列に戻す */
   .hcol-body:has(> blockquote) {
+    writing-mode: horizontal-tb;
     display: flex;
     flex-direction: column;
+    flex-wrap: nowrap;
+    row-gap: 0;
     height: var(--honoka-h);
+    max-height: none;
     max-width: none;
   }
 
@@ -396,8 +427,10 @@ body.page-yoishigure .depth-breadcrumb--sections a:not(.icon):not(.headerlink):i
     height: calc(var(--honoka-h) - 2.5em - 1lh - 1px);
   }
 
-  /* 引用は欄の底に揃える */
+  /* 引用は欄の底に揃える（幅は欄いっぱい） */
   .hcol-body > blockquote {
+    width: auto;
+    max-width: none;
     margin: auto 0 0;
   }
 
