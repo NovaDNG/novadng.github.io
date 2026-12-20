@@ -1154,9 +1154,9 @@
     
     
     
-    <category term="gadget" scheme="https://novadng.studio/tags/gadget/"/>
-    
     <category term="thoughts" scheme="https://novadng.studio/tags/thoughts/"/>
+    
+    <category term="gadget" scheme="https://novadng.studio/tags/gadget/"/>
     
   </entry>
   
@@ -1206,9 +1206,9 @@
     
     
     
-    <category term="photography" scheme="https://novadng.studio/tags/photography/"/>
-    
     <category term="thoughts" scheme="https://novadng.studio/tags/thoughts/"/>
+    
+    <category term="photography" scheme="https://novadng.studio/tags/photography/"/>
     
   </entry>
   
