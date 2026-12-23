@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://novadng.studio/Works/</loc>
+    
+    <lastmod>2026-12-23</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://novadng.studio/Works/Yoishigure/StellaMira</loc>
     
     <lastmod>2026-12-23</lastmod>
@@ -30,15 +39,6 @@
   
   <url>
     <loc>https://novadng.studio/Works/Yoishigure/StellaMiraHistory</loc>
-    
-    <lastmod>2026-12-20</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://novadng.studio/Works/</loc>
     
     <lastmod>2026-12-20</lastmod>
     
