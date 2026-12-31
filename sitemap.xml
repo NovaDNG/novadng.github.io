@@ -155,15 +155,6 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Works/Yoishigure/HonoRuka/5</loc>
-    
-    <lastmod>2026-12-24</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://novadng.studio/2025-03/TripToTokyo2025Part3/</loc>
     
     <lastmod>2026-12-24</lastmod>
@@ -192,15 +183,6 @@
   
   <url>
     <loc>https://novadng.studio/2026-02/TripToTokyo2026FebPart4/</loc>
-    
-    <lastmod>2026-12-24</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://novadng.studio/Works/Yoishigure/HonoRuka/4</loc>
     
     <lastmod>2026-12-24</lastmod>
     
@@ -1694,42 +1676,6 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Works/Yoishigure/HonoRuka/3</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://novadng.studio/Works/Yoishigure/HonoRuka/2</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://novadng.studio/Works/Yoishigure/HonoRuka/1</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://novadng.studio/Works/Yoishigure/HonoRuka/0</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://novadng.studio/Works/Yoishigure/Minstrel_Yoishigure_JP</loc>
     
     <lastmod>2026-12-03</lastmod>
@@ -1984,7 +1930,7 @@
 
   <url>
     <loc>https://novadng.studio/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
