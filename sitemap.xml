@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://novadng.studio/2027-01/DesignRecordKosakuHP/</loc>
+    
+    <lastmod>2026-12-31</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://novadng.studio/Works/Yoishigure/GhostOfTheSea</loc>
     
     <lastmod>2026-12-31</lastmod>
@@ -461,7 +470,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Frames/Events/Tokyo2025jun</loc>
+    <loc>https://novadng.studio/Frames/Events/Tokyo2025feb</loc>
     
     <lastmod>2026-12-06</lastmod>
     
@@ -470,7 +479,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Frames/Events/Tokyo2025feb</loc>
+    <loc>https://novadng.studio/Frames/Events/Tokyo2025jun</loc>
     
     <lastmod>2026-12-06</lastmod>
     
@@ -533,7 +542,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Frames/Cityscape</loc>
+    <loc>https://novadng.studio/Frames/Birds</loc>
     
     <lastmod>2026-12-06</lastmod>
     
@@ -542,7 +551,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Frames/Birds</loc>
+    <loc>https://novadng.studio/Frames/Cityscape</loc>
     
     <lastmod>2026-12-06</lastmod>
     
@@ -740,24 +749,6 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Works/Yoishigure/Citadel</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://novadng.studio/Works/Yoishigure/FrozenEmotions</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://novadng.studio/Works/Yoishigure/GhostLeg</loc>
     
     <lastmod>2026-12-03</lastmod>
@@ -776,7 +767,16 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Works/Yoishigure/RedMoon</loc>
+    <loc>https://novadng.studio/Works/Yoishigure/FrozenEmotions</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://novadng.studio/Works/Yoishigure/Citadel</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -795,6 +795,15 @@
   
   <url>
     <loc>https://novadng.studio/Works/Yoishigure/Ballad</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://novadng.studio/Works/Yoishigure/RedMoon</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -839,7 +848,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Works/Yoishigure/Indifferent</loc>
+    <loc>https://novadng.studio/Works/Yoishigure/Hameln</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -848,7 +857,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Works/Yoishigure/Hameln</loc>
+    <loc>https://novadng.studio/Works/Yoishigure/Minstrel</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -866,7 +875,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Works/Yoishigure/Minstrel</loc>
+    <loc>https://novadng.studio/Works/Yoishigure/Indifferent</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1109,15 +1118,6 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Works/Yoishigure/PrayForDawn</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://novadng.studio/Works/Yoishigure/PlusMinus0</loc>
     
     <lastmod>2026-12-03</lastmod>
@@ -1128,6 +1128,15 @@
   
   <url>
     <loc>https://novadng.studio/Works/Yoishigure/RayThroughTheRift</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://novadng.studio/Works/Yoishigure/PrayForDawn</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1172,7 +1181,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Works/Yoishigure/NegaPosi</loc>
+    <loc>https://novadng.studio/Works/Yoishigure/Nadir</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1190,7 +1199,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Works/Yoishigure/Nadir</loc>
+    <loc>https://novadng.studio/Works/Yoishigure/Nerine</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1199,7 +1208,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Works/Yoishigure/Nerine</loc>
+    <loc>https://novadng.studio/Works/Yoishigure/NegaPosi</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1244,7 +1253,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Works/Yoishigure/LunarSerenade</loc>
+    <loc>https://novadng.studio/Works/Yoishigure/LasterA</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1253,7 +1262,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Works/Yoishigure/LasterA</loc>
+    <loc>https://novadng.studio/Works/Yoishigure/LunarSerenade</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1307,7 +1316,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Works/Yoishigure/ChildlikeInnocence</loc>
+    <loc>https://novadng.studio/Works/Yoishigure/Barcarola</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1316,7 +1325,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Works/Yoishigure/Barcarola</loc>
+    <loc>https://novadng.studio/Works/Yoishigure/ChildlikeInnocence</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1334,7 +1343,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Works/Yoishigure/FriendshipGraffiti</loc>
+    <loc>https://novadng.studio/Works/Yoishigure/FrontLine</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1343,7 +1352,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Works/Yoishigure/FrontLine</loc>
+    <loc>https://novadng.studio/Works/Yoishigure/FriendshipGraffiti</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1388,7 +1397,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Works/Yoishigure/Etoile</loc>
+    <loc>https://novadng.studio/Works/Yoishigure/EphemeralWorld</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1397,7 +1406,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Works/Yoishigure/EphemeralWorld</loc>
+    <loc>https://novadng.studio/Works/Yoishigure/Etoile</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1424,6 +1433,15 @@
   </url>
   
   <url>
+    <loc>https://novadng.studio/Works/Yoishigure/ConnectingStar</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://novadng.studio/Works/Yoishigure/ChantingofSin</loc>
     
     <lastmod>2026-12-03</lastmod>
@@ -1434,15 +1452,6 @@
   
   <url>
     <loc>https://novadng.studio/Works/Yoishigure/Castaway</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://novadng.studio/Works/Yoishigure/ConnectingStar</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1496,6 +1505,15 @@
   </url>
   
   <url>
+    <loc>https://novadng.studio/Works/Yoishigure/ChanteAvecMoi</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://novadng.studio/Works/Yoishigure/Bouvardia</loc>
     
     <lastmod>2026-12-03</lastmod>
@@ -1506,15 +1524,6 @@
   
   <url>
     <loc>https://novadng.studio/Works/Yoishigure/ForNow</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://novadng.studio/Works/Yoishigure/ChanteAvecMoi</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1577,7 +1586,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Works/KAMIHARI/Hug</loc>
+    <loc>https://novadng.studio/Works/KAMIHARI/CongruentVerses</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1586,7 +1595,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Works/KAMIHARI/CongruentVerses</loc>
+    <loc>https://novadng.studio/Works/KAMIHARI/Hug</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1622,15 +1631,6 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/Frames/Portraits/Cloris</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://novadng.studio/Frames/Portraits/LondonExhibision</loc>
     
     <lastmod>2026-12-03</lastmod>
@@ -1641,6 +1641,15 @@
   
   <url>
     <loc>https://novadng.studio/Frames/Portraits/Ren</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://novadng.studio/Frames/Portraits/Cloris</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1712,15 +1721,6 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/2025-03/TripToTokyo2025Part2/</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://novadng.studio/2026-02/TripToTokyo2026FebPart1/</loc>
     
     <lastmod>2026-12-03</lastmod>
@@ -1730,7 +1730,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/2024-10/TripToTokyo2/</loc>
+    <loc>https://novadng.studio/2025-03/TripToTokyo2025Part2/</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1740,6 +1740,15 @@
   
   <url>
     <loc>https://novadng.studio/2024-10/TripToTokyo1/</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://novadng.studio/2024-10/TripToTokyo2/</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1775,7 +1784,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/2022-01/Standard-Obsession/</loc>
+    <loc>https://novadng.studio/2025-09/StepIntoUWA1/</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1784,7 +1793,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/2025-09/StepIntoUWA1/</loc>
+    <loc>https://novadng.studio/2022-01/Standard-Obsession/</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1811,6 +1820,15 @@
   </url>
   
   <url>
+    <loc>https://novadng.studio/2022-05/Pen-F-pitfalls/</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://novadng.studio/2025-03/OMthePetit/</loc>
     
     <lastmod>2026-12-03</lastmod>
@@ -1821,15 +1839,6 @@
   
   <url>
     <loc>https://novadng.studio/2022-09/Standard-Obsession-2/</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://novadng.studio/2022-05/Pen-F-pitfalls/</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1874,7 +1883,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/2025-04/Bags/</loc>
+    <loc>https://novadng.studio/2024-12/BestOf2024Photography/</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1883,7 +1892,7 @@
   </url>
   
   <url>
-    <loc>https://novadng.studio/2024-12/BestOf2024Photography/</loc>
+    <loc>https://novadng.studio/2025-04/Bags/</loc>
     
     <lastmod>2026-12-03</lastmod>
     
